@@ -211,7 +211,7 @@ jobs:
         env:
           SOURCE_REVISION: ${{ needs.build.outputs.revision }}
           PLAYWRIGHT_MODULE: ${{ runner.temp }}/pages-browser/node_modules/playwright/index.mjs
-          EXAM_BASE_URL: https://zj139.github.io/coffee-and-infinity/english/full-exams/
+          EXAM_BASE_URL: https://vincent-arqain.github.io/coffee-and-infinity-latin/english/full-exams/
           EXAM_ARTIFACT_DIR: artifacts/daily-live/english-exams
         run: node scripts/verify-english-exams.mjs
       - name: Verify live publication capacity and pinned reader revision
