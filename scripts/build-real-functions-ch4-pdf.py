@@ -77,7 +77,7 @@ def main():
                      '完备性': 'ux5b8cux5907ux6027'}
             target += '-' + known.get(frag, frag)
         return r'\hyperref[' + target + ']{'
-    tex = re.sub(r'\\href\{https://zj139\.github\.io/coffee-and-infinity/notes/(' + '|'.join(IDS) + r')/(?:#([^}]+))?\}\{', local_link, tex)
+    tex = re.sub(r'\\href\{https://(?:zj139\.github\.io/coffee-and-infinity|vincent-arqain\.github\.io/coffee-and-infinity-latin)/notes/(' + '|'.join(IDS) + r')/(?:#([^}]+))?\}\{', local_link, tex)
     # Add a compact clickable exercise-number index, avoiding a 57-line TOC.
     blocks = []
     for prefix, count, label in [('4.1',16,'练习题 4.1'),('4.2',8,'练习题 4.2'),('4',33,'复习题 4')]:

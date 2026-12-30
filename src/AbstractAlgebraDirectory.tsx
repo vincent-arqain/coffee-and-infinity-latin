@@ -29,7 +29,7 @@ export function AbstractAlgebraDirectory({items}:{items:PublicEntry[]}) {
           {intro&&<a href={entryUrl(intro)+'/'}>绪论与知识框架</a>}
           {intro?.attachmentPath&&<a href={'/files/'+intro.attachmentPath}>绪论 PDF</a>}
           {review&&<a href={entryUrl(review)+'/'}>数学校审与勘误</a>}
-          <a href="https://github.com/ZJ139/coffee-and-infinity/blob/main/docs/abstract-algebra/BUILD-CHECKLIST.md">课程建设清单</a>
+          <a href="https://github.com/vincent-arqain/coffee-and-infinity-latin/blob/main/docs/abstract-algebra/BUILD-CHECKLIST.md">课程建设清单</a>
         </nav>
         <p><strong>正文验收进度 {accepted.length} / {catalog.total} 节</strong>　已提供 {published.length} 节。{next&&<>下一节 §{next.number} {next.title}。</>}
           {intro&&<>绪论单列，{catalog.introduction.acceptance==='accepted' && intro.attachmentPath?'已验收':'待线上验收'}。</>}

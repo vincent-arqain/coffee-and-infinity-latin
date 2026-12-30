@@ -31,6 +31,8 @@ with ZipFile(BytesIO(sys.stdin.buffer.read())) as z:
     sys.stdout.buffer.write(z.read('CMC决赛高年级组_逐题分析与解答.html'))
 `],{input:pack,maxBuffer:16e6,encoding:'utf8'});
   const data=JSON.parse(raw.match(/id="db">([\s\S]*?)<\/script>/)[1]);
+  // The archived pack predates the mirror; rewrite its course links to this site.
+  for(const q of data.rows)for(const k of ['link','olink'])if(q[k])q[k]=q[k].replace('https://zj139.github.io/coffee-and-infinity/','https://vincent-arqain.github.io/coffee-and-infinity-latin/');
   const paper=JSON.parse(raw.match(/id="paper">([\s\S]*?)<\/script>/)[1]);
   const runtime=Buffer.from(raw.match(/<script>([\s\S]*?)<\/script>/)[1]);
   assert.equal(hash(runtime),'103a53763cc033bba8d175bf3f0ba597c3505c9b6747dd3f2c7bc2a6bfcc8ae7');
