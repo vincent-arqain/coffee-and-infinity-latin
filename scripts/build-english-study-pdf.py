@@ -23,7 +23,7 @@ def tex(md,compact=False):
   md=re.sub(r'(?m)^\|[^\n]+\n\|[ :|\-]+\n(?:\|[^\n]+(?:\n|$))+',table_list,md)
  md=re.sub(r'\[([^\]]+)\]\(#[^ )]+ "pink-evidence"\)',lambda m:r'\hl{'+esc(m[1])+'}',md)
  md=re.sub(rf'!\[[^\]]*\]\(/writing-prompts/{YEAR}-figure.webp\)',lambda _:r'\begin{center}\includegraphics[width=.50\linewidth]{'+str(YEAR)+r'-figure.png}\end{center}',md)
- md=re.sub(r'\]\((/[^ )]+)',r'](https://zj139.github.io/coffee-and-infinity\1',md)
+ md=re.sub(r'\]\((/[^ )]+)',r'](https://vincent-arqain.github.io/coffee-and-infinity-latin\1',md)
  md=re.sub(r'\[([^\]]+)\]\(#[^ )]+\)',r'\1',md)
  out=subprocess.run(['pandoc','-f','markdown+raw_tex','-t','latex','--wrap=none'],input=md,text=True,capture_output=True,check=True).stdout
  out=re.sub(r'\\(hypertarget|label)\{([^{}]+)\}',lambda m:'\\'+m[1]+'{fragment-'+str(fragment_number)+'-'+m[2]+'}',out)
@@ -91,7 +91,7 @@ head=r'''\documentclass[10pt,a4paper,landscape]{article}
 \item \textbf{作文：} 范文和模板均是本站学习材料；模板中的方括号须替换，不可整段照搬到不匹配的题目。
 \end{itemize}
 \textbf{核对依据：} 站内《2017英一.pdf》第2—5、7—8页。原卷未附阅读答案表，本册依据原文论证，不标称官方答案。文中政策、事件与数字按试题写作时的语境理解。
-\par\vspace{5pt}\href{https://zj139.github.io/coffee-and-infinity/english/2017-study/}{网站总入口：2017年阅读、翻译与作文精排}\hfill 修订：2026年12月1日
+\par\vspace{5pt}\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/english/2017-study/}{网站总入口：2017年阅读、翻译与作文精排}\hfill 修订：2026年12月1日
 \clearpage\tableofcontents\clearpage
 '''
 head=head.replace('2017',str(YEAR)).replace('2026年12月1日',REVISION)

@@ -16,7 +16,7 @@
 
 本批内容已通过正式站验收，累计 27 / 45 讲。[PR #299](https://github.com/ZJ139/coffee-and-infinity/pull/299) 合并至 [2f56c59](https://github.com/ZJ139/coffee-and-infinity/commit/2f56c59972c7f06d1381fa585afce92d5b445afb)。[正式站浏览器记录](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51298867562/job/158489281896) 覆盖 51 个图表状态、3 个时间平均值、两次留出误差、9 讲的 36 组函数检查、综合程序运行与下载、越界查询和草稿恢复。后续显示校正单独复核选中按钮的悬停文字与 5 时标注。[显示校正及专项复验](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51306888644/job/158528442957)已通过。
 
-[项目页](https://zj139.github.io/coffee-and-infinity/cs/weather/)以模拟气温表为例。4 时估计 4 ℃，八小时平均为 4.9375 ℃。分别隐去 2 时与 5 时，绝对误差为 3.6 ℃ 和 4.5 ℃。说明插值假设和留出检验的适用范围。
+[项目页](https://vincent-arqain.github.io/coffee-and-infinity-latin/cs/weather/)以模拟气温表为例。4 时估计 4 ℃，八小时平均为 4.9375 ℃。分别隐去 2 时与 5 时，绝对误差为 3.6 ℃ 和 4.5 ℃。说明插值假设和留出检验的适用范围。
 
 - Python 基础依次学习文本与元组、异常和缺测、按时刻分组求均值。
 - 算法依次学习稳定插入排序、双指针归并、二分定位相邻观测。
@@ -25,7 +25,7 @@
 
 ## CS04　校园最短路
 
-[项目页](https://zj139.github.io/coffee-and-infinity/cs/campus/)与综合程序共用七个坐标和八条双向路。按目录追加九讲后共 36 / 45 讲（14、11、11）。[PR #302](https://github.com/ZJ139/coffee-and-infinity/pull/302) 合入 [af45f09](https://github.com/ZJ139/coffee-and-infinity/commit/af45f0924a863c22f7fb3038befbc6fa195010eb)，[Pages 正式站专项](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51319424230/job/158550308552)已通过。
+[项目页](https://vincent-arqain.github.io/coffee-and-infinity-latin/cs/campus/)与综合程序共用七个坐标和八条双向路。按目录追加九讲后共 36 / 45 讲（14、11、11）。[PR #302](https://github.com/ZJ139/coffee-and-infinity/pull/302) 合入 [af45f09](https://github.com/ZJ139/coffee-and-infinity/commit/af45f0924a863c22f7fb3038befbc6fa195010eb)，[Pages 正式站专项](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51319424230/job/158550308552)已通过。
 
 南门 A 到图书馆 E，经钟楼 B 为两段 300 米，经花园 C 和食堂 D 为三段 180 米。封闭 CD 后，绕球场 F 为四段 220 米。封闭 FG 可使宿舍 G 成为孤立点。地图的两种计价都显示路径、总长和搜索过程，允许任意组合封路。编辑器使用独立的 `campus-route` 草稿，按需填入地图参数，下载 `campus-route.py`。
 
@@ -38,7 +38,7 @@
 
 ## CS05　受限预算下的最优方案
 
-[器材采购实验](https://zj139.github.io/coffee-and-infinity/cs/budget/)与[综合程序](https://zj139.github.io/coffee-and-infinity/cs/budget/#cs-report)共用三件器材。预算 7 时，按收益密度先买支架 A、再买话筒 B 只能得 14 分。放弃支架，买话筒和录音机 C 能得 18 分。若 B 的评分从 8 改为 6，A+C 与 B+C 分别花 6 和 7，都得 16 分。可调范围为预算 0 至 24、单件成本 1 至 8、收益 0 至 16。每件至多买一次，允许剩余预算。
+[器材采购实验](https://vincent-arqain.github.io/coffee-and-infinity-latin/cs/budget/)与[综合程序](https://vincent-arqain.github.io/coffee-and-infinity-latin/cs/budget/#cs-report)共用三件器材。预算 7 时，按收益密度先买支架 A、再买话筒 B 只能得 14 分。放弃支架，买话筒和录音机 C 能得 18 分。若 B 的评分从 8 改为 6，A+C 与 B+C 分别花 6 和 7，都得 16 分。可调范围为预算 0 至 24、单件成本 1 至 8、收益 0 至 16。每件至多买一次，允许剩余预算。
 
 本批源码共 45 讲（17、14、14），含四个跨课程项目。正式验收以合并后 Pages 工作流及计算机科学专项结果为准。
 

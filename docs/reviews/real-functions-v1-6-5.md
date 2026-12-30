@@ -26,4 +26,4 @@
 - 全站 TypeScript 检查、公式预编译、180 项测试、静态构建及 verify 通过。预编译覆盖 34508 个不同公式，构建 1183 页、886 条资料。新节共有 941 处公式、696 个独立 SVG、7 个定理类内容框、44 个正文目录与题号跳转。已核对生成页、每种 SVG、同源 PDF、§6.1 续解、§6.4 双向导航及 §7.1 待编写入口。
 - 发布由主分支的 GitHub Pages 工作流执行。合并后核对工作流、正式目录、正文锚点与下载文件的 SHA-256，结果记入该次发布 PR。
 
-[课程第六章](https://zj139.github.io/coffee-and-infinity/math/real-functions-v1/#chapter-6) · [§6.5 正文](https://zj139.github.io/coffee-and-infinity/notes/140e188d82bb59c40addf313/) · [正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/real-functions-v1/real-functions-v1-6-5.pdf)
+[课程第六章](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/real-functions-v1/#chapter-6) · [§6.5 正文](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/140e188d82bb59c40addf313/) · [正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/real-functions-v1/real-functions-v1-6-5.pdf)

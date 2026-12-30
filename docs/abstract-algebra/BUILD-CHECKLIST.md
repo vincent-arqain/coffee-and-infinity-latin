@@ -1,6 +1,6 @@
 # 抽象代数课程建设清单
 
-[课程目录](https://zj139.github.io/coffee-and-infinity/math/abstract-algebra/) · [校审记录](https://zj139.github.io/coffee-and-infinity/notes/8c2930789aa2d57415e0a7dc/)
+[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/abstract-algebra/) · [校审记录](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8c2930789aa2d57415e0a7dc/)
 
 Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、例题与习题。全课程六章 30 节，绪论单列。目录及教材页码以 [abstractAlgebraCatalog.json](../../src/abstractAlgebraCatalog.json) 为准。主教材阅读器页码为印刷页码加 2。只发布独立整理的课程稿和配图。
 
@@ -62,8 +62,8 @@ Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、�
 
 [PR #211](https://github.com/ZJ139/coffee-and-infinity/pull/211) 已合并至 [1b3ebe4](https://github.com/ZJ139/coffee-and-infinity/commit/1b3ebe41dca0d740fe9c04c4b038b58f07817bd1)。[Pages 工作流](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50764844338) 通过全站 209 项自动测试、构建、验证、部署和正式域名浏览器检查。北京时间 17 时 18 分，目录、绪论、§1.1 及校审页在 Chromium 的 320、390、768、1440 像素视口均通过，含页内目录跳转与整页宽度检查。此次未作 iOS Safari 真机测试。
 
-- [绪论](https://zj139.github.io/coffee-and-infinity/notes/70ebe0f069af40aad017e34f/) 共 73 处公式，5 个目录目标。[PDF](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-introduction.pdf) 共 206337 字节，SHA-256 为 `db23e7149d012ecd8459937ac44931558d6af6f62974eca9771d06fc2587ac4d`。
-- [§1.1](https://zj139.github.io/coffee-and-infinity/notes/cb6b5bc9cf2cbe600a3eff74/) 共 458 处公式，8 个目录目标，7 道教材习题，4 道原创进阶题。[PDF](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-1-1.pdf) 共 325518 字节，SHA-256 为 `78ee776cbe5b0ff0760f956be07897c744a7adb05fbaba9a6c7a0927c1a337d4`。
+- [绪论](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/70ebe0f069af40aad017e34f/) 共 73 处公式，5 个目录目标。[PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-introduction.pdf) 共 206337 字节，SHA-256 为 `db23e7149d012ecd8459937ac44931558d6af6f62974eca9771d06fc2587ac4d`。
+- [§1.1](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/cb6b5bc9cf2cbe600a3eff74/) 共 458 处公式，8 个目录目标，7 道教材习题，4 道原创进阶题。[PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-1-1.pdf) 共 325518 字节，SHA-256 为 `78ee776cbe5b0ff0760f956be07897c744a7adb05fbaba9a6c7a0927c1a337d4`。
 - 正式网站两份附件与提交内容逐字节一致，SVG 与 MathML 一一配对，未发现坏图、缺失锚点或公式错误。保留复核脚本，撤下本批临时工作流步骤。
 
 ## §1.2　映射及其性质
@@ -76,8 +76,8 @@ Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、�
 
 [PR #216](https://github.com/ZJ139/coffee-and-infinity/pull/216) 合并至 [13e6d3a](https://github.com/ZJ139/coffee-and-infinity/commit/13e6d3a3c504382f59f9d1b32d03cdcbfc5bca52)。[全站构建](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50803937623/job/156791918785)通过 210 项测试、构建及验证。[正式站点验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50803937623/job/156798739819)北京时间 21 时 13 分通过。
 
-- [本节正文](https://zj139.github.io/coffee-and-infinity/notes/f8f3dd59b1831cc5aff16b52/)的 579 处公式与 MathML 一一配对，无资源加载错误。核对了 9 个目录目标、习题 8—10、问题 A—D、前后节跳转及课程目录。Chromium 视口为 320、390、768、1440 像素，未在 iOS Safari 真机上测试。
-- [本节 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-1-2.pdf) 共 329015 字节，SHA-256 为 `a66b1915492b6520986ff111f8ea104d9cce9e7c537711f5a16da165f296d215`。三份线上附件均与提交版本一致。
+- [本节正文](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/f8f3dd59b1831cc5aff16b52/)的 579 处公式与 MathML 一一配对，无资源加载错误。核对了 9 个目录目标、习题 8—10、问题 A—D、前后节跳转及课程目录。Chromium 视口为 320、390、768、1440 像素，未在 iOS Safari 真机上测试。
+- [本节 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-1-2.pdf) 共 329015 字节，SHA-256 为 `a66b1915492b6520986ff111f8ea104d9cce9e7c537711f5a16da165f296d215`。三份线上附件均与提交版本一致。
 - 本次正文验收为 2/30，绪论单列。下次保留本节复核用例，随 §1.3 增补检查，收齐第一章习题。
 
 ## A01　等价类、群与子群
@@ -95,9 +95,9 @@ Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、�
 
 | 讲义 | 公式与 MathML 配对 | 目录目标 | PDF 字节数 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| [§1.3 等价关系与集合分类](https://zj139.github.io/coffee-and-infinity/notes/c2c4e6bb82a5e307116f9b58/) | 371 | 8 | [298570](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-1-3.pdf) | `782ba437485cb41bff27aafb612bb6b175520b6053248559f08837d0fadb7075` |
-| [§2.1 群的定义与例子](https://zj139.github.io/coffee-and-infinity/notes/dffcc473f801471befe6a80e/) | 650 | 9 | [327264](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-2-1.pdf) | `fcbf75ca74df412d188a6e58bf2b7c99bf40c4f9ebac0be1d67ee841aea98d8a` |
-| [§2.2 子群及其判定](https://zj139.github.io/coffee-and-infinity/notes/ad728dfaf62718a8db1531af/) | 594 | 8 | [315055](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-2-2.pdf) | `4d234a1705f6199d5d6e6018590adf72d58f329ac09033b07bef62d29f8f48a5` |
+| [§1.3 等价关系与集合分类](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c2c4e6bb82a5e307116f9b58/) | 371 | 8 | [298570](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-1-3.pdf) | `782ba437485cb41bff27aafb612bb6b175520b6053248559f08837d0fadb7075` |
+| [§2.1 群的定义与例子](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/dffcc473f801471befe6a80e/) | 650 | 9 | [327264](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-2-1.pdf) | `fcbf75ca74df412d188a6e58bf2b7c99bf40c4f9ebac0be1d67ee841aea98d8a` |
+| [§2.2 子群及其判定](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ad728dfaf62718a8db1531af/) | 594 | 8 | [315055](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-2-2.pdf) | `4d234a1705f6199d5d6e6018590adf72d58f329ac09033b07bef62d29f8f48a5` |
 
 保留逐节复核脚本。撤下本批工作流的临时检查步骤。验收只计课程发布，学习记录单独保留。
 
@@ -116,8 +116,8 @@ Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、�
 
 | 讲义 | 公式与 MathML | 一级目录 | PDF 字节数 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§2.3 变换群与置换群　群的同构](https://zj139.github.io/coffee-and-infinity/notes/07691fb8359fc4e06d3e84ae/) | 673 | 8 | [382663](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-2-3.pdf) | `dabfcd7b481d0147164548edc3713ad4eab097d61cf1a6aa3a72fbcfa2511f2a` |
-| [§2.4 循环群](https://zj139.github.io/coffee-and-infinity/notes/e11aee998ddc773dfe3bf1d9/) | 540 | 8 | [303790](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-2-4.pdf) | `a1c680ca7c881f054a6ae0ff2741f2443c3632809331e1537991e1cba776dbfd` |
+| [§2.3 变换群与置换群　群的同构](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/07691fb8359fc4e06d3e84ae/) | 673 | 8 | [382663](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-2-3.pdf) | `dabfcd7b481d0147164548edc3713ad4eab097d61cf1a6aa3a72fbcfa2511f2a` |
+| [§2.4 循环群](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e11aee998ddc773dfe3bf1d9/) | 540 | 8 | [303790](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-2-4.pdf) | `a1c680ca7c881f054a6ae0ff2741f2443c3632809331e1537991e1cba776dbfd` |
 
 两节分别计入第 6、第 7 节。保留课程复核脚本，只撤下本次临时验收步骤。学习进度独立记录。
 
@@ -136,9 +136,9 @@ Lichao《抽象代数》为主教材，Yao《抽象代数学》补充证明、�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§2.5 不变子群与商群](https://zj139.github.io/coffee-and-infinity/notes/596d9482d4d4fa8a2cc2090d/) | 795 | 9 | [360509](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-2-5.pdf) | `3bbc9fb3ebffad6c96b6bb6363a24b009eae0347286a34b2faa2886b9a4b622b` |
-| [§3.1 群的同态](https://zj139.github.io/coffee-and-infinity/notes/b814f8d447be5ff94f7e86d4/) | 461 | 8 | [299941](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-3-1.pdf) | `a8e1332efa351f3891f0443bb5bc2c1fe8dc602a432027d6d003258ed952c356` |
-| [§3.2 同态基本定理](https://zj139.github.io/coffee-and-infinity/notes/16be88321a7b7efb42d3baef/) | 680 | 9 | [327961](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-3-2.pdf) | `63646732742901879986e15fec106bb62e028010d837bde12b1d07f62550292c` |
+| [§2.5 不变子群与商群](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/596d9482d4d4fa8a2cc2090d/) | 795 | 9 | [360509](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-2-5.pdf) | `3bbc9fb3ebffad6c96b6bb6363a24b009eae0347286a34b2faa2886b9a4b622b` |
+| [§3.1 群的同态](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b814f8d447be5ff94f7e86d4/) | 461 | 8 | [299941](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-3-1.pdf) | `a8e1332efa351f3891f0443bb5bc2c1fe8dc602a432027d6d003258ed952c356` |
+| [§3.2 同态基本定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/16be88321a7b7efb42d3baef/) | 680 | 9 | [327961](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-3-2.pdf) | `63646732742901879986e15fec106bb62e028010d837bde12b1d07f62550292c` |
 
 三节分别计入第 8、9、10 节。保留正式验收脚本与测试用例，撤下本批临时工作流步骤。
 
@@ -158,8 +158,8 @@ Chromium 在 320、390、768、1440 像素视口下核验课程目录、前后�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§3.3 群作用于集合](https://zj139.github.io/coffee-and-infinity/notes/56f2ce6252d5aa09c2eaba55/) | 453 | 8 | [354453](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-3-3.pdf) | `cfb857400a6ff45f1f579acb887a32dee954f3ab782f1483181c9b8f597a62d9` |
-| [§3.4* Sylow 定理](https://zj139.github.io/coffee-and-infinity/notes/6f9206398b0a9afed0b3b2c6/) | 710 | 9 | [331921](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-3-4.pdf) | `37a00f50ebbf1e8fac2635d1854b6edd5a5a23004a70926948b536adcb5b7785` |
+| [§3.3 群作用于集合](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/56f2ce6252d5aa09c2eaba55/) | 453 | 8 | [354453](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-3-3.pdf) | `cfb857400a6ff45f1f579acb887a32dee954f3ab782f1483181c9b8f597a62d9` |
+| [§3.4* Sylow 定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/6f9206398b0a9afed0b3b2c6/) | 710 | 9 | [331921](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-3-4.pdf) | `37a00f50ebbf1e8fac2635d1854b6edd5a5a23004a70926948b536adcb5b7785` |
 
 两节分别计入第 11、12 节。保留正式验收脚本与测试用例，撤下本批临时工作流步骤。
 
@@ -177,7 +177,7 @@ Chromium 在 320、390、768、1440 像素视口下检查课程目录、前后�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§3.5 直积与有限交换群](https://zj139.github.io/coffee-and-infinity/notes/49322a465b8f7524d96b3d7f/) | 712 | 9 | [367375](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-3-5.pdf) | `c25303f49aa8b1438dd39aea31339d04b1f5b5ca7abc1f5718e531194e38045d` |
+| [§3.5 直积与有限交换群](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/49322a465b8f7524d96b3d7f/) | 712 | 9 | [367375](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-3-5.pdf) | `c25303f49aa8b1438dd39aea31339d04b1f5b5ca7abc1f5718e531194e38045d` |
 
 §3.5 计入第 13 节，第三章验收完成。保留课程测试和正式验收脚本，撤下本批临时工作流步骤。
 
@@ -195,8 +195,8 @@ Chromium 在 320、390、768、1440 像素视口下检查课程目录、前后�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§4.1 环的定义与例子](https://zj139.github.io/coffee-and-infinity/notes/203af77322c51db43e6db22a/) | 398 | 8 | [280926](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-1.pdf) | `ee6e3bc31db3d1819294246fa76daa4596d560a780878fbe717f9391f107db50` |
-| [§4.2 环的基本性质](https://zj139.github.io/coffee-and-infinity/notes/0a96a797f16928e1ab44ee16/) | 575 | 9 | [333652](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-2.pdf) | `0cb20548fe780314810564ee178495d9fdf6a6e476686e31f09d13787de07d1e` |
+| [§4.1 环的定义与例子](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/203af77322c51db43e6db22a/) | 398 | 8 | [280926](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-1.pdf) | `ee6e3bc31db3d1819294246fa76daa4596d560a780878fbe717f9391f107db50` |
+| [§4.2 环的基本性质](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0a96a797f16928e1ab44ee16/) | 575 | 9 | [333652](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-2.pdf) | `0cb20548fe780314810564ee178495d9fdf6a6e476686e31f09d13787de07d1e` |
 
 §4.1、§4.2 依次计入第 14、15 节。保留课程测试和验收脚本，撤下 A06 临时工作流步骤。
 
@@ -218,10 +218,10 @@ Chromium 在 320、390、768、1440 像素视口核验课程目录、讲义、�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§4.3 子环　理想与商环](https://zj139.github.io/coffee-and-infinity/notes/b135eaf120b20cca550068cd/) | 494 | 8 | [286842](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-3.pdf) | `411bb0e918a10f1326bde4ba873dd0033711de823cbfec67bee5f691a15a95dc` |
-| [§4.4 素理想与极大理想](https://zj139.github.io/coffee-and-infinity/notes/b5ac9597fc1cba006db837f2/) | 486 | 8 | [274771](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-4.pdf) | `e06b2edd9be0ea4ac648a6484e7f3104b71fb63d0a15e29ded3a4e90ab7870f1` |
-| [§4.5 环的同态](https://zj139.github.io/coffee-and-infinity/notes/bbcb8ab2ee405183ec701145/) | 459 | 8 | [293690](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-5.pdf) | `4bf1cb022dd4c9a6d937e75ae705a065282a0ed25f030f3e744c86f44799e54f` |
-| [§4.6 同态基本定理](https://zj139.github.io/coffee-and-infinity/notes/b8d27faf6358cc08507e04f2/) | 428 | 8 | [287917](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-6.pdf) | `f8d2c8e63259ae1d2c117b1413901e16a76bb86e56650bfbe61cc8a57a3f43c7` |
+| [§4.3 子环　理想与商环](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b135eaf120b20cca550068cd/) | 494 | 8 | [286842](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-3.pdf) | `411bb0e918a10f1326bde4ba873dd0033711de823cbfec67bee5f691a15a95dc` |
+| [§4.4 素理想与极大理想](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b5ac9597fc1cba006db837f2/) | 486 | 8 | [274771](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-4.pdf) | `e06b2edd9be0ea4ac648a6484e7f3104b71fb63d0a15e29ded3a4e90ab7870f1` |
+| [§4.5 环的同态](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/bbcb8ab2ee405183ec701145/) | 459 | 8 | [293690](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-5.pdf) | `4bf1cb022dd4c9a6d937e75ae705a065282a0ed25f030f3e744c86f44799e54f` |
+| [§4.6 同态基本定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b8d27faf6358cc08507e04f2/) | 428 | 8 | [287917](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-6.pdf) | `f8d2c8e63259ae1d2c117b1413901e16a76bb86e56650bfbe61cc8a57a3f43c7` |
 
 §4.3—4.6 依次计入第 16—19 节。下一批 A08 单独精读 §4.7《唯一分解整环》，用习题四第 25、26 题核齐全章 26 题。保留课程测试及正式验收脚本，撤下 A07 临时工作流步骤。
 
@@ -236,8 +236,8 @@ Chromium 在 320、390、768、1440 像素视口核验课程目录、讲义、�
 
 [PR #253](https://github.com/ZJ139/coffee-and-infinity/pull/253) 合并至 [8c58329](https://github.com/ZJ139/coffee-and-infinity/commit/8c5832989e96f66a38869dc82200efe80ba59412)。[全站构建](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50996248858/job/157446574587)通过类型检查、公式预编译、219 项自动测试、构建与验证。[部署](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50996248858/job/157454145804)后，[正式验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50996248858/job/157454391231)在 Chromium 的 320、390、768、1440 像素视口复核目录、绪论、20 节正文及校审页，逐一核对 21 份正式 PDF。未做 iOS Safari 真机测试。
 
-- [§4.7 唯一分解整环](https://zj139.github.io/coffee-and-infinity/notes/e7b6f2c55043c29bb0989cad/)含 532 组 SVG 与 MathML、8 个目次目标、2 幅矢量图。核实与 §4.6 的双向导航、教材习题和四道进阶题入口。全章 26 题各一次。
-- [正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-4-7.pdf)共 11 页，320538 字节，与提交文件逐字节一致。SHA-256 为 `2c9d5b496cdee51fe6b7b2a466923bac004d7acae7185d859c0ca2afc2a5667a`。
+- [§4.7 唯一分解整环](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e7b6f2c55043c29bb0989cad/)含 532 组 SVG 与 MathML、8 个目次目标、2 幅矢量图。核实与 §4.6 的双向导航、教材习题和四道进阶题入口。全章 26 题各一次。
+- [正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-4-7.pdf)共 11 页，320538 字节，与提交文件逐字节一致。SHA-256 为 `2c9d5b496cdee51fe6b7b2a466923bac004d7acae7185d859c0ca2afc2a5667a`。
 
 第四章七节均已通过。保留课程回归测试和正式站点复核脚本，撤下 A08 临时检查步骤。下一批为 A09。
 
@@ -259,10 +259,10 @@ Chromium 在 320、390、768、1440 像素视口核验课程目录、讲义、�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§5.1 分式域](https://zj139.github.io/coffee-and-infinity/notes/11864d26d4b20df7ab1b14e1/) | 346 | 8 | [270210](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-5-1.pdf) | `64c81fe4d5e88e73fafcca02320d55433c75930ccf5b3964461d4b2cde9473b2` |
-| [§5.2 域的特征](https://zj139.github.io/coffee-and-infinity/notes/6078f936b34dccb3882117c1/) | 283 | 8 | [254158](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-5-2.pdf) | `4ad255c5b15b33824154fbae9948c192f3036e777324c572e5246d7bf8a54732` |
-| [§5.3 单纯扩张](https://zj139.github.io/coffee-and-infinity/notes/e16af54b36db7276a415066e/) | 406 | 8 | [287201](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-5-3.pdf) | `41e38b167851af1dcea5faf4f8845db0525412c8232c1b21d7d26100499747d1` |
-| [§5.4 有限扩张与代数扩张](https://zj139.github.io/coffee-and-infinity/notes/55ea9758191eba7e2850e8e5/) | 503 | 8 | [280438](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-5-4.pdf) | `1c92aa1837f93ad369145233fb20435aea944e6bd8759bc19ee446c9ff7a5d41` |
+| [§5.1 分式域](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/11864d26d4b20df7ab1b14e1/) | 346 | 8 | [270210](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-5-1.pdf) | `64c81fe4d5e88e73fafcca02320d55433c75930ccf5b3964461d4b2cde9473b2` |
+| [§5.2 域的特征](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/6078f936b34dccb3882117c1/) | 283 | 8 | [254158](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-5-2.pdf) | `4ad255c5b15b33824154fbae9948c192f3036e777324c572e5246d7bf8a54732` |
+| [§5.3 单纯扩张](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e16af54b36db7276a415066e/) | 406 | 8 | [287201](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-5-3.pdf) | `41e38b167851af1dcea5faf4f8845db0525412c8232c1b21d7d26100499747d1` |
+| [§5.4 有限扩张与代数扩张](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/55ea9758191eba7e2850e8e5/) | 503 | 8 | [280438](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-5-4.pdf) | `1c92aa1837f93ad369145233fb20435aea944e6bd8759bc19ee446c9ff7a5d41` |
 
 §5.1—5.4 依次计入第 21—24 节。保留课程回归测试与线上复核脚本，撤下 A09 临时工作流步骤。
 
@@ -277,8 +277,8 @@ Chromium 在 320、390、768、1440 像素视口核验课程目录、讲义、�
 
 [PR #261](https://github.com/ZJ139/coffee-and-infinity/pull/261) 已合并至 [9f153c5](https://github.com/ZJ139/coffee-and-infinity/commit/9f153c592f3816c7e0da7875f55bf009212fdc2f)。[全站构建](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51041845675/job/157591702634)通过类型检查、公式预编译、221 项自动测试及 1284 个 HTML 页面的验证。[部署](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51041845675/job/157604964946)后，[正式站浏览器验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51041845675/job/157605378686)在 Chromium 的 320、390、768、1440 像素视口核对目录、绪论、25 节正文及校审页。未使用 iOS Safari 真机。
 
-- [§5.5 分裂域](https://zj139.github.io/coffee-and-infinity/notes/53f7e95d37fc57162a857765/) 含 540 组公式与 MathML、9 个目录目标、1 幅矢量图。检查 §5.4 双向链接、教材与原创题入口、目次跳转和页面宽度。习题五第 1—17 题各出现一次。
-- 26 份正式 PDF 均与提交版本逐字节一致。[本节 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-5-5.pdf) 共 11 页，289221 字节，SHA-256 为 `8740d9f6dce06bd407d1d0b7dd06fe6cc1ab14c974d240bd01db1022ef3ae5f3`。
+- [§5.5 分裂域](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/53f7e95d37fc57162a857765/) 含 540 组公式与 MathML、9 个目录目标、1 幅矢量图。检查 §5.4 双向链接、教材与原创题入口、目次跳转和页面宽度。习题五第 1—17 题各出现一次。
+- 26 份正式 PDF 均与提交版本逐字节一致。[本节 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-5-5.pdf) 共 11 页，289221 字节，SHA-256 为 `8740d9f6dce06bd407d1d0b7dd06fe6cc1ab14c974d240bd01db1022ef3ae5f3`。
 
 §5.5 计入第 25 节。第五章全部通过，保留课程回归测试与线上复核脚本，撤下 A10 临时检查步骤。
 
@@ -295,8 +295,8 @@ Chromium 在 320、390、768、1440 像素视口核验课程目录、讲义、�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§6.1 有限域的结构特点](https://zj139.github.io/coffee-and-infinity/notes/0c5d63c0fc5c06a114e0745e/) | 435 | 8 | [274775](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-6-1.pdf) | `7a2c5b95acdb92d43cca1fa4cadaa087e05a772c3a2565545142950ec748af6d` |
-| [§6.2 有限域中元素的表示与运算](https://zj139.github.io/coffee-and-infinity/notes/030dfdf3faac0f3ffed8e30b/) | 265 | 8 | [263151](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-6-2.pdf) | `840e749046ec317ee5177604b0e6ec812785fef74a393038d78d5a8b5ca62b84` |
+| [§6.1 有限域的结构特点](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0c5d63c0fc5c06a114e0745e/) | 435 | 8 | [274775](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-6-1.pdf) | `7a2c5b95acdb92d43cca1fa4cadaa087e05a772c3a2565545142950ec748af6d` |
+| [§6.2 有限域中元素的表示与运算](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/030dfdf3faac0f3ffed8e30b/) | 265 | 8 | [263151](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-6-2.pdf) | `840e749046ec317ee5177604b0e6ec812785fef74a393038d78d5a8b5ca62b84` |
 
 §6.1、§6.2 依次计入第 26、27 节。保留课程测试和线上复核脚本，撤下本批的临时工作流步骤。
 
@@ -316,9 +316,9 @@ Chromium 在 320、390、768、1440 像素视口核验目录、绪论、30 节�
 
 | 正文 | 公式 | 目次 | PDF 字节 | SHA-256 |
 | --- | ---: | ---: | ---: | --- |
-| [§6.3 有限域上的多项式](https://zj139.github.io/coffee-and-infinity/notes/c2c9d9037b75f1b0be78fd8a/) | 393 | 8 | [265699](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-6-3.pdf) | `c2b257cd49ecb6d5dfba498e6fa86151828df0b42b12eaabe27387678ee433dc` |
-| [§6.4 迹函数与范数](https://zj139.github.io/coffee-and-infinity/notes/567762a621a6695ed78b9d2b/) | 352 | 8 | [263902](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-6-4.pdf) | `48885f95e34da808109759c54809fb536c9eab207d18fe7699e3934f1a94c917` |
-| [§6.5 有限域的应用](https://zj139.github.io/coffee-and-infinity/notes/feb66ee050d9023b1e7a773e/) | 359 | 8 | [319999](https://zj139.github.io/coffee-and-infinity/files/notes/abstract-algebra/abstract-algebra-6-5.pdf) | `5d464f2af666b8330c1a6430502681d417f7f5feab424899118202d888c2b3fe` |
+| [§6.3 有限域上的多项式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c2c9d9037b75f1b0be78fd8a/) | 393 | 8 | [265699](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-6-3.pdf) | `c2b257cd49ecb6d5dfba498e6fa86151828df0b42b12eaabe27387678ee433dc` |
+| [§6.4 迹函数与范数](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/567762a621a6695ed78b9d2b/) | 352 | 8 | [263902](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-6-4.pdf) | `48885f95e34da808109759c54809fb536c9eab207d18fe7699e3934f1a94c917` |
+| [§6.5 有限域的应用](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/feb66ee050d9023b1e7a773e/) | 359 | 8 | [319999](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/abstract-algebra/abstract-algebra-6-5.pdf) | `5d464f2af666b8330c1a6430502681d417f7f5feab424899118202d888c2b3fe` |
 
 §6.3—6.5 依次计入第 28—30 节。习题六第 1—13 题各收一次。保留课程回归测试和正式验收脚本，登记复核仅在本课程的登记提交上执行。
 

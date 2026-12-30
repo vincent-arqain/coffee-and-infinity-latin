@@ -2,13 +2,13 @@
 
 网站、字体、数学公式和附件全部托管在 GitHub。读者无需登录；站主通过 GitHub 登录管理。网页由 Pages 发布，大附件存放在 Releases，GitHub Actions 校验通过后自动更新网站。
 
-部署目标：https://zj139.github.io/coffee-and-infinity/
+部署目标：https://vincent-arqain.github.io/coffee-and-infinity-latin/
 
 [搜索分页、分享卡片、LaTeX 编译器与链接检查说明](docs/browser-tools.md)
 
 ## 复变函数讲义
 
-数学板块的 [复变函数](https://zj139.github.io/coffee-and-infinity/math/complex-functions/) 栏目依史济怀、刘太顺教材建立九章四十八节目录。已完成第一至第八章共 42 节讲义，各章依次收录 63、74、49、91、58、28、25、43 道教材原题（共 431 道），定理、性质附证明，原题疑误另列校注；第九章六节待编。各章讲义 PDF 由 `python scripts/build-complex-functions-pdf.py --chapter N` 从 Markdown 生成（需 Pandoc、XeLaTeX 与 xeCJK）；第四章的既有校审附录在重新生成时保留。中文采用 Fandol 宋体，数学采用 Computer Modern，排版参数沿用既定参考文件。
+数学板块的 [复变函数](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/complex-functions/) 栏目依史济怀、刘太顺教材建立九章四十八节目录。已完成第一至第八章共 42 节讲义，各章依次收录 63、74、49、91、58、28、25、43 道教材原题（共 431 道），定理、性质附证明，原题疑误另列校注；第九章六节待编。各章讲义 PDF 由 `python scripts/build-complex-functions-pdf.py --chapter N` 从 Markdown 生成（需 Pandoc、XeLaTeX 与 xeCJK）；第四章的既有校审附录在重新生成时保留。中文采用 Fandol 宋体，数学采用 Computer Modern，排版参数沿用既定参考文件。
 
 ## 上传资料
 
@@ -48,7 +48,7 @@
 
 ### 网站发布空间
 
-[管理资料](https://zj139.github.io/coffee-and-infinity/manage/) 显示两个独立分区，合计 **2 GB**。这里按十进制计量。主站和课程分区各有 1 GB 上限，余量不能互借。Releases 附件单独存储，构建仅读取元数据，生成的介绍页和搜索索引仍计入主站。
+[管理资料](https://vincent-arqain.github.io/coffee-and-infinity-latin/manage/) 显示两个独立分区，合计 **2 GB**。这里按十进制计量。主站和课程分区各有 1 GB 上限，余量不能互借。Releases 附件单独存储，构建仅读取元数据，生成的介绍页和搜索索引仍计入主站。
 
 - 主站遵守 [GitHub Pages 单站上限](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)。原始公式图、丘赛三份完整讲义及现有附件继续在主站。构建完成与写入发布清单后都会检查大小，超过 900 MB 提醒，超过 1 GB 停止部署。
 - 知识阅读器使用同仓库独立的 [course-readers 分支](https://github.com/ZJ139/coffee-and-infinity/tree/course-readers)，本项目为当前版本设置 1 GB 预算。每份 HTML 内置正文、公式和字体。单文件控制在 90 MB 以内，历史版本仅占用 Git 仓库空间。构建与分发隔离，只有写入此分支的作业有内容写权限。文件不变时复用现有提交，旧版主站继续引用原来的固定版本。

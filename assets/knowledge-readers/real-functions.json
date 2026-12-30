@@ -14,7 +14,7 @@
       "n": "1.1",
       "ch": 1,
       "title": "集合运算及其性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/568e92288ccee8e04962f528/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/568e92288ccee8e04962f528/",
       "pg": 1,
       "cards": [
         [
@@ -32,7 +32,7 @@
       "n": "1.2",
       "ch": 1,
       "title": "集合的势（基数）、用势研究实函数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/74d178baefccc44e77c67853/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/74d178baefccc44e77c67853/",
       "pg": 17,
       "cards": [
         [
@@ -50,7 +50,7 @@
       "n": "1.3",
       "ch": 1,
       "title": "集类：环、$\\sigma$ 环、代数、$\\sigma$ 代数、单调类",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/d8767a208ee921be0f9949eb/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/d8767a208ee921be0f9949eb/",
       "pg": 42,
       "cards": [
         [
@@ -77,7 +77,7 @@
       "n": "1.4",
       "ch": 1,
       "title": "$\\mathbb R^n$ 中的拓扑：开集、闭集、$G_\\delta$ 集、$F_\\sigma$ 集、Borel 集",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/245a1c038ecc4863b33b18a2/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/245a1c038ecc4863b33b18a2/",
       "pg": 50,
       "cards": [
         [
@@ -95,7 +95,7 @@
       "n": "1.5",
       "ch": 1,
       "title": "Baire 定理及其应用",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/8d7ddb2a3140cdde2d829503/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8d7ddb2a3140cdde2d829503/",
       "pg": 67,
       "cards": [
         [
@@ -113,7 +113,7 @@
       "n": "1.6",
       "ch": 1,
       "title": "闭集上连续函数的延拓定理、Cantor 疏朗三分集、Cantor 函数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/040f43c441a3b42f7d8bac1f/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/040f43c441a3b42f7d8bac1f/",
       "pg": 80,
       "cards": [
         [
@@ -140,7 +140,7 @@
       "n": "2.1",
       "ch": 2,
       "title": "环上的测度、外测度、测度的延拓",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/43cb09055de0573759f77b18/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/43cb09055de0573759f77b18/",
       "pg": 98,
       "cards": [
         [
@@ -158,7 +158,7 @@
       "n": "2.2",
       "ch": 2,
       "title": "$\\sigma$ 有限测度、测度延拓的惟一性定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/41b304486ab69015038d6daf/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/41b304486ab69015038d6daf/",
       "pg": 113,
       "cards": [
         [
@@ -176,7 +176,7 @@
       "n": "2.3",
       "ch": 2,
       "title": "Lebesgue 测度、Lebesgue–Stieltjes 测度",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/32802c476c79ecfdcbf47ab1/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/32802c476c79ecfdcbf47ab1/",
       "pg": 123,
       "cards": [
         [
@@ -194,7 +194,7 @@
       "n": "2.4",
       "ch": 2,
       "title": "Jordan 测度、Hausdorff 测度",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/7f18a2360f672aec9ea299e5/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/7f18a2360f672aec9ea299e5/",
       "pg": 147,
       "cards": [
         [
@@ -221,7 +221,7 @@
       "n": "2.5",
       "ch": 2,
       "title": "测度的典型实例和应用",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/75fa5a2ae4685b324fcf45af/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/75fa5a2ae4685b324fcf45af/",
       "pg": 165,
       "cards": [
         [
@@ -239,7 +239,7 @@
       "n": "3.1",
       "ch": 3,
       "title": "可测空间、可测函数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/bae802fb752f6162606cdc92/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/bae802fb752f6162606cdc92/",
       "pg": 174,
       "cards": [
         [
@@ -257,7 +257,7 @@
       "n": "3.2",
       "ch": 3,
       "title": "测度空间、可测函数的收敛性、Lebesgue 可测函数的结构",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/1f3a19ea67c736860ad6ef85/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/1f3a19ea67c736860ad6ef85/",
       "pg": 185,
       "cards": [
         [
@@ -284,7 +284,7 @@
       "n": "3.3",
       "ch": 3,
       "title": "积分理论",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/8d69dc08fedaf092bd4be9ea/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8d69dc08fedaf092bd4be9ea/",
       "pg": 208,
       "cards": [
         [
@@ -302,7 +302,7 @@
       "n": "3.4",
       "ch": 3,
       "title": "积分收敛定理（Lebesgue 控制收敛定理、Levi 引理、Fatou 引理）",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/40e0912ec76652ea96838917/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/40e0912ec76652ea96838917/",
       "pg": 228,
       "cards": [
         [
@@ -329,7 +329,7 @@
       "n": "3.5",
       "ch": 3,
       "title": "Lebesgue 可积函数与连续函数、Lebesgue 积分与 Riemann 积分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/27809d43c3f7eaa485c47908/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/27809d43c3f7eaa485c47908/",
       "pg": 244,
       "cards": [
         [
@@ -347,7 +347,7 @@
       "n": "3.6",
       "ch": 3,
       "title": "单调函数、有界变差函数、Vitali 覆盖定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/1bab00124a75aba6c0fda3f2/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/1bab00124a75aba6c0fda3f2/",
       "pg": 256,
       "cards": [
         [
@@ -374,7 +374,7 @@
       "n": "3.7",
       "ch": 3,
       "title": "重积分与累次积分、Fubini 定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/8b4c07b000542e968b0068ea/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8b4c07b000542e968b0068ea/",
       "pg": 283,
       "cards": [
         [
@@ -392,7 +392,7 @@
       "n": "3.8",
       "ch": 3,
       "title": "变上限积分的导数、绝对（全）连续函数与 Newton–Leibniz 公式",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/c9fc8c834fef752831e9683d/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c9fc8c834fef752831e9683d/",
       "pg": 304,
       "cards": [
         [
@@ -410,7 +410,7 @@
       "n": "3.9",
       "ch": 3,
       "title": "Lebesgue–Stieltjes 积分、Riemann–Stieltjes 积分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/69fe7d9049a701c99e7e7676/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/69fe7d9049a701c99e7e7676/",
       "pg": 343,
       "cards": [
         [
@@ -428,7 +428,7 @@
       "n": "4.1",
       "ch": 4,
       "title": "$\\mathcal L^p$ 空间",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/c15167148a7e99cbefa5d46f/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c15167148a7e99cbefa5d46f/",
       "pg": 380,
       "cards": [
         [
@@ -455,7 +455,7 @@
       "n": "4.2",
       "ch": 4,
       "title": "$\\mathcal L^2$ 空间",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/a1a665ae4cd9f8c09efae12e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/a1a665ae4cd9f8c09efae12e/",
       "pg": 403,
       "cards": [
         [

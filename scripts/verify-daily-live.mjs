@@ -13,8 +13,8 @@ assert.match(revision || '', /^[a-f0-9]{40}$/);
 const sameRevision = !process.env.SOURCE_ROOT || revision === process.env.GITHUB_SHA;
 const base = new URL(config.siteUrl);
 assert.equal(base.protocol, 'https:');
-assert.equal(base.hostname, 'zj139.github.io');
-assert.equal(base.pathname, '/coffee-and-infinity/');
+assert.equal(base.hostname, 'vincent-arqain.github.io');
+assert.equal(base.pathname, '/coffee-and-infinity-latin/');
 await mkdir('artifacts/daily-live', {recursive: true});
 const report = {revision, baseUrl: base.href, startedAt: new Date().toISOString(),
   collections: [], pages: [], navigation: [], errors: [], status: 'running'};

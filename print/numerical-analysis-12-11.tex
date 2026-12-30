@@ -122,7 +122,7 @@ b_n=(-55)^n\left(b_0+\sum_{j=1}^n\frac{\eta_j}{(-55)^j}\right).
 \(12\) & \(0.715\) & \(0.718\) & \(0.711\) & \(-27776.357\) \\
 \end{longtable}
 
-到第八步，两个显式结果的末位才开始不同。最后一列与教材的十三行全部吻合。末值参与了拟合，其余各行才是对模型的检验。表中只有三位小数，无法据此唯一恢复原计算的舍入顺序。打开\href{https://zj139.github.io/coffee-and-infinity/math/numerical-analysis/\#stiff-experiment}{刚性实验}，可以对照快模态的乘子和数值轨道。
+到第八步，两个显式结果的末位才开始不同。最后一列与教材的十三行全部吻合。末值参与了拟合，其余各行才是对模型的检验。表中只有三位小数，无法据此唯一恢复原计算的舍入顺序。打开\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/math/numerical-analysis/\#stiff-experiment}{刚性实验}，可以对照快模态的乘子和数值轨道。
 
 \textbf{刚性比的口径}　对所有特征值实部均负的常系数系统，比较的是最快与最慢的衰减率，取 \(\max_j|\operatorname{Re}\lambda_j|/\min_j|\operatorname{Re}\lambda_j|\)。本例为 \(2000\)。若直接用最大的负实部除以最小的负实部，就会得到倒数。对 \(y'=f(x,y)\)，可以在当前点考察雅可比矩阵 \(J=f_y\) 的特征值。它只能描述局部线性化的部分信息，变动的特征方向也会影响解，见问题 D。
 

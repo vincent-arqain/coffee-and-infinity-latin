@@ -259,7 +259,7 @@ updated_at: "2026-12-23"
 
 ### §1.2正式验收记录
 
-[PR #185](https://github.com/ZJ139/coffee-and-infinity/pull/185)已合并，提交b7fadcf；[GitHub Pages构建与部署成功](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46654618968)。[正式讲义](https://zj139.github.io/coffee-and-infinity/notes/ad7b38c4765eba676cbfb314/)及[12页PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-1-2.pdf)均通过验收。
+[PR #185](https://github.com/ZJ139/coffee-and-infinity/pull/185)已合并，提交b7fadcf；[GitHub Pages构建与部署成功](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46654618968)。[正式讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ad7b38c4765eba676cbfb314/)及[12页PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-1-2.pdf)均通过验收。
 
 网页359处公式、295个去重公式资源、1幅示意图及10个目录跳转已核验；NT西文正文与数学字体均已接入。线上PDF与逐页检查的本地文件完全一致，SHA-256为 `36dc028142fc45170f6e2ac7dd09daf32d5312d3226ca1031a312f2fb1a16252`。完成桌面正式页面与目录交互检查。第一章两节及章末综合训练全部完成，下一节§2.1《正则参数曲线》。
 
@@ -275,7 +275,7 @@ updated_at: "2026-12-23"
 
 ### §2.1正式验收记录
 
-[PR #188](https://github.com/ZJ139/coffee-and-infinity/pull/188)已合并，提交88b70cc；[GitHub Pages部署46818522314](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46818522314)成功。[正式讲义](https://zj139.github.io/coffee-and-infinity/notes/d188d92b3d00a19e37240a60/)和[12页PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-1.pdf)均已核验。
+[PR #188](https://github.com/ZJ139/coffee-and-infinity/pull/188)已合并，提交88b70cc；[GitHub Pages部署46818522314](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46818522314)成功。[正式讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/d188d92b3d00a19e37240a60/)和[12页PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-1.pdf)均已核验。
 
 正式网页405处公式、315个去重公式资源、4幅图及样式资源均可访问，8个目录锚点和主内容锚点完整；课程入口和上一节可到达本节。线上PDF与已逐页检查的文件逐字节相同（409332字节，SHA-256：`df506833341d331e066e95b29f163b78724647ae7882191477369bbc7d362651`）。正式站已完成桌面浏览器视觉与目录交互验收；不将桌面检查说成手机或iPad实机测试。check、161项测试、1177页构建及整站verify通过。
 
@@ -295,7 +295,7 @@ updated_at: "2026-12-23"
 
 2026-12-02，[PR #194](https://github.com/ZJ139/coffee-and-infinity/pull/194)已合并，内容提交`629b0503809556d59c491f9885294127906aba52`；[Pages部署46876332318](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46876332318)成功。
 
-[正式讲义](https://zj139.github.io/coffee-and-infinity/notes/999c94b2ec898ca41d8b2eea/)与[11页CM bea PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-2.pdf)均验收通过。正式网页299处公式、259个去重公式资源、2幅图与样式资源可访问，8个本节目次锚点及主内容锚点完整；课程目录与§2.1均可到达本节。正式站完成桌面视觉与目录交互检查，不将其说成手机或iPad实机测试。
+[正式讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/999c94b2ec898ca41d8b2eea/)与[11页CM bea PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-2.pdf)均验收通过。正式网页299处公式、259个去重公式资源、2幅图与样式资源可访问，8个本节目次锚点及主内容锚点完整；课程目录与§2.1均可到达本节。正式站完成桌面视觉与目录交互检查，不将其说成手机或iPad实机测试。
 
 线上PDF与逐页检查的11页文件逐字节相同：363721字节；SHA-256 `e1f114272f14861fb68cdf8145733d2ab88c94cfd6a852355eac86870aae7f5e`。PDF含8个目录书签，字体嵌入通过。TypeScript检查、161/161测试、1179页构建和1189个HTML／192454个站内链接与资源检查通过。
 
@@ -317,7 +317,7 @@ PDF严格沿用用户最高优先参考讲义的A4黑白版式、11pt正文、�
 
 2026-12-03，[PR #197](https://github.com/ZJ139/coffee-and-infinity/pull/197)已合并，内容提交`378bbcaff59082f88e4d3b9a6c5f64a3e0ffe8dc`；[Pages部署46932029654](https://github.com/ZJ139/coffee-and-infinity/actions/runs/46932029654)的build/deploy均成功。
 
-[正式讲义](https://zj139.github.io/coffee-and-infinity/notes/4c6955b267f4611166c04390/)与[16页PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-3.pdf)验收通过。网页486处公式、383个去重公式资源、2幅图均完整；9个本节目次锚点及主内容锚点有效，课程目录和上一节入口可达。本页388个去重图片及样式资源均返回HTTP 200。
+[正式讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/4c6955b267f4611166c04390/)与[16页PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-3.pdf)验收通过。网页486处公式、383个去重公式资源、2幅图均完整；9个本节目次锚点及主内容锚点有效，课程目录和上一节入口可达。本页388个去重图片及样式资源均返回HTTP 200。
 
 正式站已完成桌面视觉与目录点击检查：全部公式和插图加载正常，分数、基线、圆角内容框和标架图显示完整，页面没有横向整体溢出；不将桌面检查记作手机或iPad实机验收。
 
@@ -338,9 +338,9 @@ PDF严格沿用用户最高优先参考讲义的A4黑白版式、11pt正文、�
 
 原工作流的部署后检查未通过。首次遇到图片解码失败，重试时图片已正常加载，但检查脚本在桌面端漏查移入侧栏的目录。将查找范围扩展到整篇文章后，对同一正式版本进行[独立浏览器复测](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50706955642)，以下各项均通过。讲义、图形和 PDF 未作更改。
 
-从[课程目录](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-2-4)和 §2.3 均可进入[本节讲义](https://zj139.github.io/coffee-and-infinity/notes/865cd5dca627ac830fc4c2b8/)。正式网页包含 550 处公式和相应的 MathML、2 幅插图及 11 道教材习题。9 个本节目次链接均有目标。在 Chromium 中将视口宽度分别设为 390、820 和 1440 像素，点击 §2.4.2 均能跳转，整页没有横向溢出。此次检查采用浏览器模拟视口，未进行手机或平板实机测试。
+从[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-2-4)和 §2.3 均可进入[本节讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/865cd5dca627ac830fc4c2b8/)。正式网页包含 550 处公式和相应的 MathML、2 幅插图及 11 道教材习题。9 个本节目次链接均有目标。在 Chromium 中将视口宽度分别设为 390、820 和 1440 像素，点击 §2.4.2 均能跳转，整页没有横向溢出。此次检查采用浏览器模拟视口，未进行手机或平板实机测试。
 
-[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-4.pdf) 共 16 页，377005 字节。下载文件与逐页校审稿的 SHA-256 一致，均为 `defad3c2002eaa2826d23a51d4440df5b12467dc2b44aaa0210368dd76db0683`。
+[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-4.pdf) 共 16 页，377005 字节。下载文件与逐页校审稿的 SHA-256 一致，均为 `defad3c2002eaa2826d23a51d4440df5b12467dc2b44aaa0210368dd76db0683`。
 
 正文进度 **6/42**，绪论单独记录。下一节为 **§2.5《曲线论基本定理》**，从教材印刷第 38 页（PDF 第 41 页）开始。
 
@@ -354,9 +354,9 @@ PDF严格沿用用户最高优先参考讲义的A4黑白版式、11pt正文、�
 
 2026 年 12 月 21 日，[PR #210](https://github.com/ZJ139/coffee-and-infinity/pull/210) 已合并到 [c960718](https://github.com/ZJ139/coffee-and-infinity/commit/c96071816323c23763c4c6a87dcd0aa623c87411)。[Pages 构建、部署和线上验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50762372719)全部成功。206 项测试通过，预编译 36,983 个去重公式，构建 1,220 个页面，核验 1,237 个 HTML 文件及 223,217 个站内链接与资源。
 
-从[课程目录](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-2-5)与 [§2.4](https://zj139.github.io/coffee-and-infinity/notes/865cd5dca627ac830fc4c2b8/) 均可进入[本节讲义](https://zj139.github.io/coffee-and-infinity/notes/9384063cc7c526ebbcabc5ee/)。[浏览器复核](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50762372719/job/156653558684)确认 486 处公式及相应 MathML、403 个去重公式 SVG、两幅数学插图、7 道原题及 9 个目录锚点。Chromium 在 390、820 和 1440 像素视口下点击 §2.5.2 均能正确定位，页面没有横向溢出。测试使用模拟视口，手机与平板实机未测。
+从[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-2-5)与 [§2.4](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/865cd5dca627ac830fc4c2b8/) 均可进入[本节讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/9384063cc7c526ebbcabc5ee/)。[浏览器复核](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50762372719/job/156653558684)确认 486 处公式及相应 MathML、403 个去重公式 SVG、两幅数学插图、7 道原题及 9 个目录锚点。Chromium 在 390、820 和 1440 像素视口下点击 §2.5.2 均能正确定位，页面没有横向溢出。测试使用模拟视口，手机与平板实机未测。
 
-[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-5.pdf) 共 16 页、402666 字节，与逐页校审稿的 SHA-256 一致，均为 `7793cc511b39b1a86384600f19316b43168a030e1d43f295cbb72af0db42ea6a`。
+[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-5.pdf) 共 16 页、402666 字节，与逐页校审稿的 SHA-256 一致，均为 `7793cc511b39b1a86384600f19316b43168a030e1d43f295cbb72af0db42ea6a`。
 
 正文已验收 **7/42**。下一节是 **§2.6《曲线参数方程在一点的标准展开》**，从教材印刷第 43 页（PDF 第 46 页）开始。
 
@@ -370,9 +370,9 @@ PDF严格沿用用户最高优先参考讲义的A4黑白版式、11pt正文、�
 
 2026 年 12 月 21 日，[PR #217](https://github.com/ZJ139/coffee-and-infinity/pull/217) 合并至 [2258b6c](https://github.com/ZJ139/coffee-and-infinity/commit/2258b6c5aad06fcd381369400dd93d12d7457247)。[Pages 构建、部署和线上验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50806144563)全部通过。210 项测试通过，预编译 37,738 个去重公式，构建 1,225 个页面，核验 1,242 个 HTML 文件和 226,139 个站内链接与资源。
 
-从[课程目录](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-2-6)和 [§2.5](https://zj139.github.io/coffee-and-infinity/notes/9384063cc7c526ebbcabc5ee/) 均可进入[本节讲义](https://zj139.github.io/coffee-and-infinity/notes/83e9cca7b6476d44632021fd/)。[正式页面复查](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50806144563/job/156807715768)核对了 412 处公式和对应的 MathML、307 份去重公式 SVG、2 幅数学插图、4 道教材习题及 9 个目录锚点。Chromium 模拟 390、820、1440 像素宽度时，点击 §2.6.2 均能定位到对应标题，整页无横向溢出。手机和平板未做实机测试。
+从[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-2-6)和 [§2.5](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/9384063cc7c526ebbcabc5ee/) 均可进入[本节讲义](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/83e9cca7b6476d44632021fd/)。[正式页面复查](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50806144563/job/156807715768)核对了 412 处公式和对应的 MathML、307 份去重公式 SVG、2 幅数学插图、4 道教材习题及 9 个目录锚点。Chromium 模拟 390、820、1440 像素宽度时，点击 §2.6.2 均能定位到对应标题，整页无横向溢出。手机和平板未做实机测试。
 
-[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-6.pdf) 共 14 页、368970 字节。线上下载文件与逐页校审稿的 SHA-256 一致，均为 `334475321483005323433ba16f9820081db6eb02d307888d384a951d9345848a`。
+[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-6.pdf) 共 14 页、368970 字节。线上下载文件与逐页校审稿的 SHA-256 一致，均为 `334475321483005323433ba16f9820081db6eb02d307888d384a951d9345848a`。
 
 正文已验收 **8/42**，绪论单列。下一节为 **§2.7《存在对应关系的曲线偶》**，从教材印刷第 49 页（PDF 第 52 页）开始。
 
@@ -391,9 +391,9 @@ PDF严格沿用用户最高优先参考讲义的A4黑白版式、11pt正文、�
 
 [正式域名浏览器验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50822777374/job/156873164530)逐节检查了课程目录、前一节入口、返回链接、公式和插图加载、页内定位与 PDF。Chromium 模拟宽度为 390、820、1440 像素。两篇正文均无整页横向溢出，第二个目录链接均能定位至相应标题。手机和平板未作实机测试。
 
-- [§2.7 存在对应关系的曲线偶](https://zj139.github.io/coffee-and-infinity/notes/db426df9dbf4ec1afeaecc0e/) 可从[课程目录](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-2-7)进入。核对 379 处公式与 MathML、284 个去重公式 SVG、2 幅图、8 道教材题、4 道原创题、9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-7.pdf) 共 13 页，357754 字节，与校审稿的 SHA-256 一致，为 `f334a7aa00c0d8e3603f425f195df500e804ef3a90f253097277315b78203fa1`。
+- [§2.7 存在对应关系的曲线偶](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/db426df9dbf4ec1afeaecc0e/) 可从[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-2-7)进入。核对 379 处公式与 MathML、284 个去重公式 SVG、2 幅图、8 道教材题、4 道原创题、9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-7.pdf) 共 13 页，357754 字节，与校审稿的 SHA-256 一致，为 `f334a7aa00c0d8e3603f425f195df500e804ef3a90f253097277315b78203fa1`。
 
-- [§2.8 平面曲线](https://zj139.github.io/coffee-and-infinity/notes/e64d31126eb724b1d722891e/) 可从[课程目录](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-2-8)进入。核对 449 处公式与 MathML、375 个去重公式 SVG、2 幅图、8 道教材题、4 道原创题、9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-2-8.pdf) 共 14 页，378046 字节，与校审稿的 SHA-256 一致，为 `130d235fef9774242c6c5944bd3257dd036af28f4eaa7864a6a239d54d53622c`。
+- [§2.8 平面曲线](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e64d31126eb724b1d722891e/) 可从[课程目录](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-2-8)进入。核对 449 处公式与 MathML、375 个去重公式 SVG、2 幅图、8 道教材题、4 道原创题、9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-2-8.pdf) 共 14 页，378046 字节，与校审稿的 SHA-256 一致，为 `130d235fef9774242c6c5944bd3257dd036af28f4eaa7864a6a239d54d53622c`。
 
 第二章 8 节全部验收。正文累计 **10/42**，绪论、附录单列。下一批为 **G02，§3.1 正则参数曲面、§3.2 切平面和法线**，从印刷第 60 页（PDF 第 63 页）开始。
 
@@ -411,9 +411,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式域名逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50841721625/job/156930638669)核对了目录入口、上一节与下一节的链接、回到总目次、公式及辅助 MathML、插图和 PDF。Chromium 在 390、820、1440 像素模拟视口下均能通过目录定位到正文，页面均无整体横向溢出。未作手机和平板实机测试。
 
-- [§3.1 正则参数曲面](https://zj139.github.io/coffee-and-infinity/notes/982d4612bec5ca125ea93879/) 和[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-1)均可访问。核对 581 处公式、451 个去重公式 SVG、3 幅图、9 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-1.pdf) 共 16 页，455414 字节，SHA-256 与逐页检查稿一致，为 `a9fbdb9ceea48a1247496bf5f82ab4acfb9969dae4a9ad88d1c95b169cb0a9ed`。
+- [§3.1 正则参数曲面](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/982d4612bec5ca125ea93879/) 和[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-1)均可访问。核对 581 处公式、451 个去重公式 SVG、3 幅图、9 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-1.pdf) 共 16 页，455414 字节，SHA-256 与逐页检查稿一致，为 `a9fbdb9ceea48a1247496bf5f82ab4acfb9969dae4a9ad88d1c95b169cb0a9ed`。
 
-- [§3.2 切平面和法线](https://zj139.github.io/coffee-and-infinity/notes/a02aaf1b79b709f045756981/) 和[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-2)均可访问。核对 367 处公式、285 个去重公式 SVG、2 幅图、6 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-2.pdf) 共 11 页，361021 字节，SHA-256 与逐页检查稿一致，为 `b753e00a6a6be6fd5e64e3012e37691ad8f1def1e3009adabc32b7df2ac87d85`。
+- [§3.2 切平面和法线](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/a02aaf1b79b709f045756981/) 和[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-2)均可访问。核对 367 处公式、285 个去重公式 SVG、2 幅图、6 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-2.pdf) 共 11 页，361021 字节，SHA-256 与逐页检查稿一致，为 `b753e00a6a6be6fd5e64e3012e37691ad8f1def1e3009adabc32b7df2ac87d85`。
 
 正文已验收 **12/42**，绪论、附录单列。下一批为 **G03，§3.3 第一基本形式、§3.4 曲面上正交参数曲线网的存在性**，从印刷第 75 页（PDF 第 78 页）开始。
 
@@ -431,9 +431,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式域名逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50857375923/job/156993076240)核对了目录入口、上一节与下一节的链接、回到总目次、公式及辅助 MathML、插图和 PDF。Chromium 在 390、820、1440 像素模拟视口下均能通过目录定位到正文，页面均无整体横向溢出。未作手机和平板实机测试。
 
-- [§3.3 第一基本形式](https://zj139.github.io/coffee-and-infinity/notes/943b4a16d5eac34f282a56ea/) 和[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-3)均可访问。核对 444 处公式、365 个去重公式 SVG、2 幅图、8 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-3.pdf) 共 15 页，376555 字节，SHA-256 与逐页检查稿一致，为 `4c6f85536b858a27d449b687b264feb8a56fc56cde6aec337f1ca0e0b01a5e6d`。
+- [§3.3 第一基本形式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/943b4a16d5eac34f282a56ea/) 和[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-3)均可访问。核对 444 处公式、365 个去重公式 SVG、2 幅图、8 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-3.pdf) 共 15 页，376555 字节，SHA-256 与逐页检查稿一致，为 `4c6f85536b858a27d449b687b264feb8a56fc56cde6aec337f1ca0e0b01a5e6d`。
 
-- [§3.4 曲面上正交参数曲线网的存在性](https://zj139.github.io/coffee-and-infinity/notes/f7cf3a8d4e2b6f418604a581/) 和[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-4)均可访问。核对 361 处公式、256 个去重公式 SVG、2 幅图、3 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-4.pdf) 共 11 页，327739 字节，SHA-256 与逐页检查稿一致，为 `35e4bba02285c9ab4a5f639a779e16dd8ab8393bf7136a32d34bb454c32e3fa6`。
+- [§3.4 曲面上正交参数曲线网的存在性](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/f7cf3a8d4e2b6f418604a581/) 和[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-4)均可访问。核对 361 处公式、256 个去重公式 SVG、2 幅图、3 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-4.pdf) 共 11 页，327739 字节，SHA-256 与逐页检查稿一致，为 `35e4bba02285c9ab4a5f639a779e16dd8ab8393bf7136a32d34bb454c32e3fa6`。
 
 正文已验收 **14/42**，绪论、附录单列。下一批为 **G04，§3.5 保长对应和保角对应、§3.6 可展曲面**，从印刷第 87 页（PDF 第 90 页）开始。
 
@@ -451,9 +451,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50936029989/job/157246640207)检查相邻页、总目次和附件链接、公式与辅助 MathML、图像解码和 PDF 下载内容。Chromium 在 390、820、1440 像素模拟视口下均能正确定位到正文，页面无整体横向溢出。未作手机和平板实机测试。
 
-- [§3.5 保长对应和保角对应](https://zj139.github.io/coffee-and-infinity/notes/08801b3c706bb13faecddbab/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-5)。核对 460 处公式及对应 MathML、369 个去重公式 SVG、2 幅图、5 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-5.pdf) 共 13 页、391378 字节，SHA-256 与本地终稿一致，为 `f754d00de491b5cb83dc85947d0c39e35de8a8c584b5523e7a7da92bbc78a946`。
+- [§3.5 保长对应和保角对应](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/08801b3c706bb13faecddbab/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-5)。核对 460 处公式及对应 MathML、369 个去重公式 SVG、2 幅图、5 道教材题、4 道进阶题和 9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-5.pdf) 共 13 页、391378 字节，SHA-256 与本地终稿一致，为 `f754d00de491b5cb83dc85947d0c39e35de8a8c584b5523e7a7da92bbc78a946`。
 
-- [§3.6 可展曲面](https://zj139.github.io/coffee-and-infinity/notes/4ca7e2e8aba193ae686d857d/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-3-6)。核对 510 处公式及对应 MathML、397 个去重公式 SVG、2 幅图、12 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-3-6.pdf) 共 15 页、410570 字节，SHA-256 与本地终稿一致，为 `e0da8aedff45631e1230fa55c1a4c624ae48f9389839dd54e854864ae36f9250`。
+- [§3.6 可展曲面](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/4ca7e2e8aba193ae686d857d/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-3-6)。核对 510 处公式及对应 MathML、397 个去重公式 SVG、2 幅图、12 道教材题、4 道进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-3-6.pdf) 共 15 页、410570 字节，SHA-256 与本地终稿一致，为 `e0da8aedff45631e1230fa55c1a4c624ae48f9389839dd54e854864ae36f9250`。
 
 第三章六节已全部验收。正文累计 **16/42**，绪论、附录单列。下一批为 **G05，§4.1 第二基本形式、§4.2 法曲率**，从印刷第 109 页（PDF 第 112 页）起。
 
@@ -471,9 +471,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50949187106/job/157292367585)检查了课程目录、相邻页跳转、公式和辅助 MathML、插图解码、目录定位和 PDF 内容。Chromium 在 390、820、1440 像素模拟视口下均能定位至正文，整页没有横向溢出。未做手机或平板实机测试。
 
-- [§4.1 第二基本形式](https://zj139.github.io/coffee-and-infinity/notes/90756ee4cc82ef879b156b75/) 与[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-1)均可访问。核对 407 处公式和对应 MathML、347 个去重公式 SVG、2 幅图、6 道教材题、4 道原创进阶题及 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-1.pdf) 共 12 页，387720 字节，SHA-256 与逐页检查稿一致，为 `b29589f4023b4e7752c472859e1d52cc92608aa2a797c0703f8873a9636ac352`。
+- [§4.1 第二基本形式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/90756ee4cc82ef879b156b75/) 与[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-1)均可访问。核对 407 处公式和对应 MathML、347 个去重公式 SVG、2 幅图、6 道教材题、4 道原创进阶题及 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-1.pdf) 共 12 页，387720 字节，SHA-256 与逐页检查稿一致，为 `b29589f4023b4e7752c472859e1d52cc92608aa2a797c0703f8873a9636ac352`。
 
-- [§4.2 法曲率](https://zj139.github.io/coffee-and-infinity/notes/3dd4ab5fc9d0d669cf0fc7b2/) 与[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-2)均可访问。核对 460 处公式和对应 MathML、366 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题及 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-2.pdf) 共 13 页，343998 字节，SHA-256 与逐页检查稿一致，为 `e2eb3decdab7d5273b4d99558b8101264ee1b260425237bc2c7ea8745ca0a656`。
+- [§4.2 法曲率](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/3dd4ab5fc9d0d669cf0fc7b2/) 与[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-2)均可访问。核对 460 处公式和对应 MathML、366 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题及 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-2.pdf) 共 13 页，343998 字节，SHA-256 与逐页检查稿一致，为 `e2eb3decdab7d5273b4d99558b8101264ee1b260425237bc2c7ea8745ca0a656`。
 
 正文已验收 **18/42**，绪论和附录单列。下一批为 **G06，§4.3 Weingarten 映射和主曲率、§4.4 主方向和主曲率的计算**，从印刷第 124 页（PDF 第 127 页）起。
 
@@ -491,9 +491,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50964262369/job/157340278248)确认目录、相邻页、公式与辅助 MathML、图形和 PDF 均可访问。Chromium 在 390、820、1440 像素模拟视口下均能从目录定位到正文，整页无横向溢出。未使用实体手机或平板。
 
-- [§4.3 Weingarten 映射和主曲率](https://zj139.github.io/coffee-and-infinity/notes/5998150fc8b92f923f38bf73/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-3)。核查 337 处公式和对应 MathML、269 个去重公式 SVG、2 幅图、6 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-3.pdf) 共 11 页，331579 字节，与逐页校对稿一致，SHA-256 为 `76eedbb875446b8787c8e4f45e1e4db9b4e2c9aff59b7cce637c325c032476de`。
+- [§4.3 Weingarten 映射和主曲率](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/5998150fc8b92f923f38bf73/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-3)。核查 337 处公式和对应 MathML、269 个去重公式 SVG、2 幅图、6 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-3.pdf) 共 11 页，331579 字节，与逐页校对稿一致，SHA-256 为 `76eedbb875446b8787c8e4f45e1e4db9b4e2c9aff59b7cce637c325c032476de`。
 
-- [§4.4 主方向和主曲率的计算](https://zj139.github.io/coffee-and-infinity/notes/8e082d7a92b5ff8f309f89f1/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-4)。核查 394 处公式和对应 MathML、333 个去重公式 SVG、2 幅图、9 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-4.pdf) 共 13 页，377123 字节，与逐页校对稿一致，SHA-256 为 `1be4ad6dba356899c52d7735e49bcd0173ca85ef6f98f0bda59e9eb1482a6c12`。
+- [§4.4 主方向和主曲率的计算](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8e082d7a92b5ff8f309f89f1/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-4)。核查 394 处公式和对应 MathML、333 个去重公式 SVG、2 幅图、9 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-4.pdf) 共 13 页，377123 字节，与逐页校对稿一致，SHA-256 为 `1be4ad6dba356899c52d7735e49bcd0173ca85ef6f98f0bda59e9eb1482a6c12`。
 
 正文累计验收 **20/42**，绪论与附录单列。下一批为 **G07，§4.5 Dupin 标形和曲面参数方程在一点的标准展开、§4.6 某些特殊曲面**，从印刷第 139 页（PDF 第 142 页）起。
 
@@ -512,9 +512,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50974679545/job/157379399265)通过。两节的目录入口、相邻页导航、公式图像、辅助 MathML、插图和 PDF 已核对。Chromium 在 390、820 和 1440 像素视口下均可由目录定位到正文，整页无横向溢出。此次为浏览器模拟，未使用实体手机或平板。
 
-- [§4.5 Dupin 标形和曲面参数方程在一点的标准展开](https://zj139.github.io/coffee-and-infinity/notes/81028221107821f6dc6ca9c2/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-5)。核查 337 处公式、286 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-5.pdf) 共 11 页，374759 字节，与逐页校对稿一致，SHA-256 为 `401660fe582995119960359752f99bb3c2006345b8412a135e9c12ffabdc7770`。
+- [§4.5 Dupin 标形和曲面参数方程在一点的标准展开](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/81028221107821f6dc6ca9c2/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-5)。核查 337 处公式、286 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-5.pdf) 共 11 页，374759 字节，与逐页校对稿一致，SHA-256 为 `401660fe582995119960359752f99bb3c2006345b8412a135e9c12ffabdc7770`。
 
-- [§4.6 某些特殊曲面](https://zj139.github.io/coffee-and-infinity/notes/56a326fc300bb5abc5677736/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-4-6)。核查 414 处公式、337 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-4-6.pdf) 共 12 页，384925 字节，与逐页校对稿一致，SHA-256 为 `09d264ea4edef5e4d75f9b11b8a1be08959f46dc6b81145c2805ef0922509a35`。
+- [§4.6 某些特殊曲面](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/56a326fc300bb5abc5677736/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-4-6)。核查 414 处公式、337 个去重公式 SVG、2 幅图、8 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-4-6.pdf) 共 12 页，384925 字节，与逐页校对稿一致，SHA-256 为 `09d264ea4edef5e4d75f9b11b8a1be08959f46dc6b81145c2805ef0922509a35`。
 
 第四章六节全部通过。正文累计验收 **22/42**，绪论与附录单列。下一批为 **G08，§5.1—5.4 曲面怎样由两种基本形式重建**，从印刷第 151 页（PDF 第 154 页）起。建议先读自然标架的运动公式与唯一性，再读曲面论基本方程与存在性。
 
@@ -535,13 +535,13 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/50998866273/job/157468130391)已通过。四节均已核查总目次、上一节与下一节之间的跳转、公式和插图加载、题数与目录锚点。Chromium 模拟 390、820 和 1440 像素视口，12 次目录定位均正确，整页无横向溢出。未使用实体手机或平板。四份线上 PDF 的校验值均与逐页校对稿一致。
 
-- [§5.1 自然标架的运动公式](https://zj139.github.io/coffee-and-infinity/notes/5a9578626589a1c15aa6b599/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-5-1)。5 道教材题，4 道原创题，8 个目录目标，222 处公式及对应的 MathML，186 个去重公式 SVG，1 幅插图。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-5-1.pdf) 共 10 页，292756 字节，SHA-256 为 `66f07869020a3627644bdcd04543dbd0285ae99005639f1c4c590fbc9f60e786`。
+- [§5.1 自然标架的运动公式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/5a9578626589a1c15aa6b599/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-5-1)。5 道教材题，4 道原创题，8 个目录目标，222 处公式及对应的 MathML，186 个去重公式 SVG，1 幅插图。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-5-1.pdf) 共 10 页，292756 字节，SHA-256 为 `66f07869020a3627644bdcd04543dbd0285ae99005639f1c4c590fbc9f60e786`。
 
-- [§5.2 曲面的唯一性定理](https://zj139.github.io/coffee-and-infinity/notes/272ad226b441c3f53d618b71/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-5-2)。3 道教材题，4 道原创题，7 个目录目标，211 处公式及对应的 MathML，173 个去重公式 SVG，1 幅插图。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-5-2.pdf) 共 8 页，268493 字节，SHA-256 为 `838e863f26e63bed56c9825d9aa259166683b7847386fe9f85e10f30f01cdbe8`。
+- [§5.2 曲面的唯一性定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/272ad226b441c3f53d618b71/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-5-2)。3 道教材题，4 道原创题，7 个目录目标，211 处公式及对应的 MathML，173 个去重公式 SVG，1 幅插图。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-5-2.pdf) 共 8 页，268493 字节，SHA-256 为 `838e863f26e63bed56c9825d9aa259166683b7847386fe9f85e10f30f01cdbe8`。
 
-- [§5.3 曲面论基本方程](https://zj139.github.io/coffee-and-infinity/notes/3c75a25b5fc90e522f9756b3/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-5-3)。5 道教材题，4 道原创题，8 个目录目标，290 处公式及对应的 MathML，233 个去重公式 SVG，1 幅插图。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-5-3.pdf) 共 10 页，292702 字节，SHA-256 为 `bf1fe0b0c4d86ec7dff4688a1afe3a521f0b5bdbe6f687a2fc5f57e161d65ba2`。
+- [§5.3 曲面论基本方程](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/3c75a25b5fc90e522f9756b3/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-5-3)。5 道教材题，4 道原创题，8 个目录目标，290 处公式及对应的 MathML，233 个去重公式 SVG，1 幅插图。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-5-3.pdf) 共 10 页，292702 字节，SHA-256 为 `bf1fe0b0c4d86ec7dff4688a1afe3a521f0b5bdbe6f687a2fc5f57e161d65ba2`。
 
-- [§5.4 曲面的存在性定理](https://zj139.github.io/coffee-and-infinity/notes/ad6252c9a02e5d6280a1a9c1/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-5-4)。4 道教材题，4 道原创题，8 个目录目标，250 处公式及对应的 MathML，211 个去重公式 SVG，1 幅插图。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-5-4.pdf) 共 10 页，321842 字节，SHA-256 为 `4ba8c7213fc9281c90501e09c4e097cc4d3d32c77293c0d5193cb30f80552570`。
+- [§5.4 曲面的存在性定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ad6252c9a02e5d6280a1a9c1/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-5-4)。4 道教材题，4 道原创题，8 个目录目标，250 处公式及对应的 MathML，211 个去重公式 SVG，1 幅插图。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-5-4.pdf) 共 10 页，321842 字节，SHA-256 为 `4ba8c7213fc9281c90501e09c4e097cc4d3d32c77293c0d5193cb30f80552570`。
 
 正文累计验收 **26/42**，绪论与附录单列。下一批为 **G09，§5.5 Gauss 定理**，从印刷第 170 页（PDF 第 173 页）起。先把相容方程除以度量行列式，再比较平面、圆柱和球面的局部保长问题。
 
@@ -555,9 +555,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [PR #258](https://github.com/ZJ139/coffee-and-infinity/pull/258) 合并至 [3c6f5bb](https://github.com/ZJ139/coffee-and-infinity/commit/3c6f5bbe3ab887b4cdbb7fb042521d96e375ea6d)。[构建与部署](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51021180716)通过 220 项测试，预编译 47732 个去重公式，生成 1266 个页面，核对 1283 份 HTML 和 261834 个站内链接及资源。
 
-[§5.5 Gauss 定理](https://zj139.github.io/coffee-and-infinity/notes/ffed75badd3df5791eba2381/) 与[课程目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-5-5)已通过[正式站验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51021180716/job/157534979338)。§5.4 与 §5.5 双向链接、9 个目录目标、395 处公式及对应 MathML、345 个去重公式 SVG、1 幅补图、7 道教材题和 4 道原创题均已核对。Chromium 模拟 320、390、820、1440 像素视口，均能由目录定位至正文，整页无横向溢出。未使用实体手机或平板。
+[§5.5 Gauss 定理](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ffed75badd3df5791eba2381/) 与[课程目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-5-5)已通过[正式站验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51021180716/job/157534979338)。§5.4 与 §5.5 双向链接、9 个目录目标、395 处公式及对应 MathML、345 个去重公式 SVG、1 幅补图、7 道教材题和 4 道原创题均已核对。Chromium 模拟 320、390、820、1440 像素视口，均能由目录定位至正文，整页无横向溢出。未使用实体手机或平板。
 
-[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-5-5.pdf) 共 14 页，362160 字节，与校对稿一致。SHA-256 为 `1ac8b5a355efa40b35a44406bfac74e469253d9fae1dfbd611a1151fcbb5a884`。
+[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-5-5.pdf) 共 14 页，362160 字节，与校对稿一致。SHA-256 为 `1ac8b5a355efa40b35a44406bfac74e469253d9fae1dfbd611a1151fcbb5a884`。
 
 第五章五节全部通过，正文累计验收 **27/42**。绪论和附录单列。下一批为 **G10，§6.1 测地曲率和测地挠率、§6.2 测地线**，从印刷第 179 页（PDF 第 182 页）起。沿圆柱螺旋线分解曲率向量，再用展开图检验局部与整体最短性。
 
@@ -575,9 +575,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51042092584/job/157620574171)确认课程入口、前后节导航、公式与辅助 MathML、插图、习题和 PDF 均通过。Chromium 在 320、390、820、1440 像素模拟视口下均可由目录定位正文，整页无横向溢出。未做实体设备测试。两份下载文件的 SHA-256 均与逐页校对稿一致。
 
-- [§6.1 测地曲率和测地挠率](https://zj139.github.io/coffee-and-infinity/notes/bb4653b7eb280b64c969dec2/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-1)。386 处公式和对应的 MathML、301 个去重公式图像、2 幅插图、10 道教材题、4 道原创进阶题、8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-1.pdf) 共 12 页，347424 字节，SHA-256 为 `cba630c7987ab6e93988e420979fc84d043b011f7beb69ae292929fa049ea04a`。
+- [§6.1 测地曲率和测地挠率](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/bb4653b7eb280b64c969dec2/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-1)。386 处公式和对应的 MathML、301 个去重公式图像、2 幅插图、10 道教材题、4 道原创进阶题、8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-1.pdf) 共 12 页，347424 字节，SHA-256 为 `cba630c7987ab6e93988e420979fc84d043b011f7beb69ae292929fa049ea04a`。
 
-- [§6.2 测地线](https://zj139.github.io/coffee-and-infinity/notes/494a04121db72231b431d759/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-2)。409 处公式和对应的 MathML、327 个去重公式图像、2 幅插图、12 道教材题、4 道原创进阶题、9 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-2.pdf) 共 13 页，374733 字节，SHA-256 为 `3ac2b4e7e1f66bd9d372eda9e82233e640ab4aac7af0731acb6e8ec3ac09e3c9`。
+- [§6.2 测地线](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/494a04121db72231b431d759/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-2)。409 处公式和对应的 MathML、327 个去重公式图像、2 幅插图、12 道教材题、4 道原创进阶题、9 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-2.pdf) 共 13 页，374733 字节，SHA-256 为 `3ac2b4e7e1f66bd9d372eda9e82233e640ab4aac7af0731acb6e8ec3ac09e3c9`。
 
 正文累计验收 **29/42**，绪论和附录单列。下一批为 **G11，§6.3 测地坐标系和法坐标系、§6.4 常曲率曲面**，从印刷第 198 页（PDF 第 201 页）起。先比较从一点出发与从一条曲线垂直出发，再由小测地圆的周长读出曲率。
 
@@ -595,9 +595,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51070983479/job/157714371120)通过。核查课程入口、§6.2 至 §6.4 之间的双向导航、公式与辅助 MathML、插图、题数和目录。Chromium 在 320、390、820、1440 像素模拟视口下均能从目录定位到正文，整页无横向溢出。未使用实体手机或平板。两份线上 PDF 的 SHA-256 均与逐页校对稿一致。
 
-- [§6.3 测地坐标系和法坐标系](https://zj139.github.io/coffee-and-infinity/notes/56d4798002b0be75dea99d54/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-3)。280 处公式和对应的 MathML、214 个去重公式图像、2 幅插图、3 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-3.pdf) 共 10 页，340735 字节，SHA-256 为 `a9f1c634065dd9b959b033a4acf8852e5a1e1fcb4938b44d7e4fc5acc55a44d4`。
+- [§6.3 测地坐标系和法坐标系](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/56d4798002b0be75dea99d54/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-3)。280 处公式和对应的 MathML、214 个去重公式图像、2 幅插图、3 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-3.pdf) 共 10 页，340735 字节，SHA-256 为 `a9f1c634065dd9b959b033a4acf8852e5a1e1fcb4938b44d7e4fc5acc55a44d4`。
 
-- [§6.4 常曲率曲面](https://zj139.github.io/coffee-and-infinity/notes/c66163cb39f4a2ac22521359/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-4)。326 处公式和对应的 MathML、271 个去重公式图像、2 幅插图、7 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-4.pdf) 共 12 页，352128 字节，SHA-256 为 `b8d2d7cabc85fb2c5475a7cac8583914c3eda4a21ca732a73a4e8526ac518c34`。
+- [§6.4 常曲率曲面](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c66163cb39f4a2ac22521359/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-4)。326 处公式和对应的 MathML、271 个去重公式图像、2 幅插图、7 道教材题、4 道原创进阶题和 8 个目录目标。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-4.pdf) 共 12 页，352128 字节，SHA-256 为 `b8d2d7cabc85fb2c5475a7cac8583914c3eda4a21ca732a73a4e8526ac518c34`。
 
 正文累计验收 **31/42**，绪论和附录单列。下一批为 **G12，§6.5—6.7 平行移动与抽象曲面**，从印刷第 215 页（PDF 第 218 页）起。先在圆柱与球面上沿路移动切向量，再用度量和联络说明为什么返回起点时方向可能改变。
 
@@ -623,11 +623,11 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51103684110/job/157822428939)通过。课程入口、§6.4 至 §6.7 的双向导航、公式与辅助 MathML、插图和习题数均已核对。Chromium 模拟 320、390、820、1440 像素视口，目录均可定位到正文，整页无横向溢出。未使用实体手机或平板。三份线上 PDF 的 SHA-256 均与逐页校对稿一致。
 
-- [§6.5 曲面上切向量的平行移动](https://zj139.github.io/coffee-and-infinity/notes/d5543e91472a1fe44c728a8d/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-5)。261 处公式及对应 MathML、222 个去重公式图像、2 幅插图、8 个目录目标。教材 3 题（第 1 题两问），另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-5.pdf) 共 10 页，326885 字节，SHA-256 为 `9597644a51289f91cba9d3ce39f2e75ddc5521c0c773bfdecb9d2f6e0bbd717d`。
+- [§6.5 曲面上切向量的平行移动](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/d5543e91472a1fe44c728a8d/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-5)。261 处公式及对应 MathML、222 个去重公式图像、2 幅插图、8 个目录目标。教材 3 题（第 1 题两问），另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-5.pdf) 共 10 页，326885 字节，SHA-256 为 `9597644a51289f91cba9d3ce39f2e75ddc5521c0c773bfdecb9d2f6e0bbd717d`。
 
-- [§6.6 抽象曲面](https://zj139.github.io/coffee-and-infinity/notes/8faeb80963ee4c6b04f80bb3/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-6)。244 处公式及对应 MathML、191 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-6.pdf) 共 9 页，302188 字节，SHA-256 为 `17901f90deb5d3d20bad6610366bc491f4852f52ee6c3210cbede91e70cf74bd`。
+- [§6.6 抽象曲面](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8faeb80963ee4c6b04f80bb3/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-6)。244 处公式及对应 MathML、191 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-6.pdf) 共 9 页，302188 字节，SHA-256 为 `17901f90deb5d3d20bad6610366bc491f4852f52ee6c3210cbede91e70cf74bd`。
 
-- [§6.7 抽象曲面上的几何学](https://zj139.github.io/coffee-and-infinity/notes/b4d447ae4fd3404d5f8c0312/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-7)。317 处公式及对应 MathML、263 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-7.pdf) 共 10 页，340535 字节，SHA-256 为 `c401852a2dab38723804a88c5f0f55ce11ec392c9bceefcd1c404f8123bb3537`。
+- [§6.7 抽象曲面上的几何学](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b4d447ae4fd3404d5f8c0312/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-7)。317 处公式及对应 MathML、263 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-7.pdf) 共 10 页，340535 字节，SHA-256 为 `c401852a2dab38723804a88c5f0f55ce11ec392c9bceefcd1c404f8123bb3537`。
 
 正文累计验收 **34/42**，绪论和附录单列。下一批为 **G13，§6.8 抽象曲面的曲率、§6.9 Gauss-Bonnet 公式**，从印刷第 235 页（PDF 第 238 页）起。用球面八分体的转角检验角盈与曲率积分，再把两条经线的夹角改为六十度。
 
@@ -653,9 +653,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51124638594/job/157904951395)通过。课程入口、§6.7 至 §6.9 的双向导航、公式、辅助 MathML、四幅插图和八道原创进阶题均已核对。Chromium 模拟 320、390、820、1440 像素视口，目录均可定位到正文，整页无横向溢出。未使用实体手机或平板。两份正式 PDF 的 SHA-256 均与逐页校对稿一致。
 
-- [§6.8 抽象曲面的曲率](https://zj139.github.io/coffee-and-infinity/notes/a9ecc41420908635fb24a726/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-8)。328 处公式及对应 MathML、277 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-8.pdf) 共 10 页，342733 字节，SHA-256 为 `a69cc9bbe58b55c0e7317af0f1b912ffa4f8c1f98bce407ed7e1e7f4a6ec80e8`。
+- [§6.8 抽象曲面的曲率](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/a9ecc41420908635fb24a726/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-8)。328 处公式及对应 MathML、277 个去重公式图像、1 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-8.pdf) 共 10 页，342733 字节，SHA-256 为 `a69cc9bbe58b55c0e7317af0f1b912ffa4f8c1f98bce407ed7e1e7f4a6ec80e8`。
 
-- [§6.9 Gauss-Bonnet 公式](https://zj139.github.io/coffee-and-infinity/notes/8d3fc057e978f498b7af5c08/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-6-9)。281 处公式及对应 MathML、224 个去重公式图像、3 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-6-9.pdf) 共 11 页，365898 字节，SHA-256 为 `8124407a2d782cb4cac59c27ae90cc1180fac5d85ab8cb3ff95249efa4b727c6`。
+- [§6.9 Gauss-Bonnet 公式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8d3fc057e978f498b7af5c08/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-6-9)。281 处公式及对应 MathML、224 个去重公式图像、3 幅插图、8 个目录目标。教材无独立习题组，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-6-9.pdf) 共 11 页，365898 字节，SHA-256 为 `8124407a2d782cb4cac59c27ae90cc1180fac5d85ab8cb3ff95249efa4b727c6`。
 
 第六章全部九节通过，正文累计验收 **36/42**。绪论单列，附录仍为 0/3。下一批为 **G14，§7.1 外形式、§7.2 外微分形式和外微分**，从印刷第 252 页（PDF 第 255 页）起。在直角坐标与极坐标下分别计算同一个一形式的外微分，核对有向面积的符号和极点的处理。
 
@@ -682,9 +682,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式站逐节验收](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51210953046/job/158190201573)通过。已核对课程目录、§6.9 与 §7.1、§7.1 与 §7.2 的双向导航、公式与辅助 MathML、插图及题数。Chromium 在 320、360、375、390、430、768、820、1024、1100 和 1440 像素模拟视口中均能从目次定位到正文，整页无横向溢出。未使用实体手机或平板。两份正式 PDF 的 SHA-256 与校对稿一致。
 
-- [§7.1 外形式](https://zj139.github.io/coffee-and-infinity/notes/bef22bafd0e0ff5f8076f1cd/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-1)。374 处公式及对应 MathML、303 个去重公式图像、1 幅插图、8 个目录目标。教材 6 题，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-1.pdf) 共 11 页，300309 字节，SHA-256 为 `00195ef44e065fcbc80cc03d1e5007dc77d068640af362b0e0b18185b5aa78e3`。
+- [§7.1 外形式](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/bef22bafd0e0ff5f8076f1cd/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-1)。374 处公式及对应 MathML、303 个去重公式图像、1 幅插图、8 个目录目标。教材 6 题，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-1.pdf) 共 11 页，300309 字节，SHA-256 为 `00195ef44e065fcbc80cc03d1e5007dc77d068640af362b0e0b18185b5aa78e3`。
 
-- [§7.2 外微分形式和外微分](https://zj139.github.io/coffee-and-infinity/notes/95763e692334e26911efee15/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-2)。399 处公式及对应 MathML、340 个去重公式图像、1 幅插图、8 个目录目标。教材 7 题，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-2.pdf) 共 14 页，351686 字节，SHA-256 为 `70656cfc6fe73d479a58c1835560bb578df60eea75638db7003e71c4ad72bfa1`。
+- [§7.2 外微分形式和外微分](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/95763e692334e26911efee15/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-2)。399 处公式及对应 MathML、340 个去重公式图像、1 幅插图、8 个目录目标。教材 7 题，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-2.pdf) 共 14 页，351686 字节，SHA-256 为 `70656cfc6fe73d479a58c1835560bb578df60eea75638db7003e71c4ad72bfa1`。
 
 正文累计验收 **38/42**。绪论单列，附录仍为 0/3。下一批为 **G15，§7.3 三维欧氏空间中的标架族、§7.4 曲面上的正交标架场**，从印刷第 278 页（PDF 第 281 页）起。让标架旋转一个随位置变化的角，比较联络形式与曲率的变化。
 
@@ -713,9 +713,9 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 本次工作流的构建与部署均成功。微分几何验收之后，独立的数值分析校审页在 320 像素视口测得 324 像素，导致该轮总状态为失败。此处仅登记已通过的微分几何两节。
 
-- [§7.3 三维欧氏空间中的标架族](https://zj139.github.io/coffee-and-infinity/notes/a17e6776a73fb2044b79cb7a/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-3)。351 处公式及对应 MathML、306 个去重公式图像、1 幅插图、8 个目录目标。教材 4 题，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-3.pdf) 共 13 页，325034 字节，SHA-256 为 `358d89137f1bca4d57a3b9a27cf493b7414d4f94d1107937c6d0c06c8d5ca947`。
+- [§7.3 三维欧氏空间中的标架族](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/a17e6776a73fb2044b79cb7a/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-3)。351 处公式及对应 MathML、306 个去重公式图像、1 幅插图、8 个目录目标。教材 4 题，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-3.pdf) 共 13 页，325034 字节，SHA-256 为 `358d89137f1bca4d57a3b9a27cf493b7414d4f94d1107937c6d0c06c8d5ca947`。
 
-- [§7.4 曲面上的正交标架场](https://zj139.github.io/coffee-and-infinity/notes/90006e4019e2456a182b4058/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-4)。478 处公式及对应 MathML、392 个去重公式图像、1 幅插图、9 个目录目标。教材 5 题，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-4.pdf) 共 14 页，374351 字节，SHA-256 为 `bd95c1687e1e291f210b5282cc3a1834641d870510922085d44bc0ee79b7ae31`。
+- [§7.4 曲面上的正交标架场](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/90006e4019e2456a182b4058/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-4)。478 处公式及对应 MathML、392 个去重公式图像、1 幅插图、9 个目录目标。教材 5 题，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-4.pdf) 共 14 页，374351 字节，SHA-256 为 `bd95c1687e1e291f210b5282cc3a1834641d870510922085d44bc0ee79b7ae31`。
 
 正文累计验收 **40/42**。绪论单列，附录仍为 0/3。下一批为 **G16，§7.5 曲面上的曲线、§7.6 应用举例**，从印刷第 304 页（PDF 第 307 页）起。以沿曲线的适配标架重算测地曲率，再比较平行曲面的主曲率和正则性，核对 Bäcklund 定理及负常曲率曲面的例子。
 
@@ -742,8 +742,8 @@ DG-057—062 记录正则性、覆盖和定向，DG-063—067 记录切空间、
 
 [正式域名逐节检查](https://github.com/ZJ139/coffee-and-infinity/actions/runs/51236424336/job/158274149571) 的第 8、9 项核对了七章目录、§7.4 至 §7.6 的双向导航、下载入口、插图、题数、目次定位、公式图像与辅助 MathML。Chromium 模拟视口宽度为 320、360、375、390、430、768、820、1024、1100、1440 像素。§7.6 在 360 像素时文档宽 361 像素，符合原有 1 像素容差，其余各档均与视口等宽。未使用实体手机或平板。两份正式 PDF 的 SHA-256 均与逐页校对稿一致。
 
-- [§7.5 曲面上的曲线](https://zj139.github.io/coffee-and-infinity/notes/730c53ecb8a58d45f26546ca/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-5)。376 处公式和对应 MathML、297 个去重公式图像、1 幅插图、8 个目次目标。教材 3 题全解，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-5.pdf) 共 13 页，338613 字节，SHA-256 为 `967edab957277e0ceadfdffa8a717276c9056c04aabf06ca2fe19b23ca383724`。
+- [§7.5 曲面上的曲线](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/730c53ecb8a58d45f26546ca/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-5)。376 处公式和对应 MathML、297 个去重公式图像、1 幅插图、8 个目次目标。教材 3 题全解，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-5.pdf) 共 13 页，338613 字节，SHA-256 为 `967edab957277e0ceadfdffa8a717276c9056c04aabf06ca2fe19b23ca383724`。
 
-- [§7.6 应用举例](https://zj139.github.io/coffee-and-infinity/notes/251c63e22d396f16dd9f73a4/) 与[目录入口](https://zj139.github.io/coffee-and-infinity/math/differential-geometry/#section-7-6)。277 处公式和对应 MathML、238 个去重公式图像、1 幅插图、8 个目次目标。教材无独立习题，例 3 的逆命题已补证，另有 4 道原创进阶题。[正式 PDF](https://zj139.github.io/coffee-and-infinity/files/notes/differential-geometry/differential-geometry-7-6.pdf) 共 10 页，315227 字节，SHA-256 为 `9d75eed9abf51390232dad5185f874416eec7cb13492eef183777c00b0703712`。
+- [§7.6 应用举例](https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/251c63e22d396f16dd9f73a4/) 与[目录入口](https://vincent-arqain.github.io/coffee-and-infinity-latin/math/differential-geometry/#section-7-6)。277 处公式和对应 MathML、238 个去重公式图像、1 幅插图、8 个目次目标。教材无独立习题，例 3 的逆命题已补证，另有 4 道原创进阶题。[正式 PDF](https://vincent-arqain.github.io/coffee-and-infinity-latin/files/notes/differential-geometry/differential-geometry-7-6.pdf) 共 10 页，315227 字节，SHA-256 为 `9d75eed9abf51390232dad5185f874416eec7cb13492eef183777c00b0703712`。
 
 七章正文 **42/42** 节已正式验收，G01—G16 全部完成。绪论另计，已验收。附录 A、B、C 另计，独立验收 0/3。复习可从 §7.5 习题 1 和 §7.6 问题 D 开始，用渐近线网重新推出正弦–Gordon 方程。

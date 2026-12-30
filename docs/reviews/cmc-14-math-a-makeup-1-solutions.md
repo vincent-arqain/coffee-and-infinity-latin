@@ -56,7 +56,7 @@
 - 构建作业 129633301571 为 success；类型检查、测试、构建、核验及产物上传均成功。
 - 部署作业 129633298506 为 failure。日志显示 Pages 接受部署请求后，多次返回空的状态文本；约 600 秒后报 `Timeout reached, aborting!`，并取消该次部署。
 - 日志时间 2026-11-10 04:36—04:46 UTC，对应北京时间 12:36—12:46。
-- 实际 HTTP 检查正赛正式地址 `https://zj139.github.io/coffee-and-infinity/essays/b74f8df282c15d55a2266b02/` 返回 404。
+- 实际 HTTP 检查正赛正式地址 `https://vincent-arqain.github.io/coffee-and-infinity-latin/essays/b74f8df282c15d55a2266b02/` 返回 404。
 - 上一个 main 提交 `872c7ff8ad6641941ac6c2eafffee5cd636833fe` 对应的工作流 42750829563 为 success。
 
 这些历史日志只能定位故障发生在 Pages 发布阶段，不能进一步确定平台故障的根本原因；“PR 已合并”“构建成功”或“已创建 deployment”均不等于文章已上线。

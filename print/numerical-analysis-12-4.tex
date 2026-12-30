@@ -255,7 +255,7 @@ C_{n+1}^{1/4}(C_{n+1}-1)=C_n^{5/4}.
 
 解答开头的问题。进一步对 \(y'=-\lambda y\)、\(\lambda>0\) 区分数值衰减、不变号和直接迭代收敛的条件。
 
-\textbf{解}　记 \(r=h\lambda/2>0\)。梯形法的精确一步为 \(y_{n+1}=(1-r)y_n/(1+r)\)，绝对值的放大因子总小于一。正初值下，保持非负需要 \(r\le1\)。解该方程的直接迭代却把每次求根误差乘以 \(-r\)，从任意初值收敛要求 \(r<1\)。题首 \(r=2\)，真解为 \(e^{-4}\)，梯形法给出 \(-1/3\)，迭代从 \(1\) 开始依次得到 \(-3,5,-11\)。可在\href{https://zj139.github.io/coffee-and-infinity/math/numerical-analysis/\#ode-experiment}{单步法实验}比较不同步数下的衰减与变号。
+\textbf{解}　记 \(r=h\lambda/2>0\)。梯形法的精确一步为 \(y_{n+1}=(1-r)y_n/(1+r)\)，绝对值的放大因子总小于一。正初值下，保持非负需要 \(r\le1\)。解该方程的直接迭代却把每次求根误差乘以 \(-r\)，从任意初值收敛要求 \(r<1\)。题首 \(r=2\)，真解为 \(e^{-4}\)，梯形法给出 \(-1/3\)，迭代从 \(1\) 开始依次得到 \(-3,5,-11\)。可在\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/math/numerical-analysis/\#ode-experiment}{单步法实验}比较不同步数下的衰减与变号。
 
 \Needspace{6\baselineskip}\subsection{问题 B　什么时候能看见两个截断误差的差别}\label{ux95eeux9898-b-ux4ec0ux4e48ux65f6ux5019ux80fdux770bux89c1ux4e24ux4e2aux622aux65adux8befux5deeux7684ux5deeux522b}
 

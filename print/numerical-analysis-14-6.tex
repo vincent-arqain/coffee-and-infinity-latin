@@ -215,7 +215,7 @@ u(x)=1-\frac{\cosh(1-x)}{\cosh 1}.
 \left(\sum_i\frac{h_i^2}{\pi^2}\|f\|_{2,K_i}^2\right)^{1/2}.
 \]
 
-这里单元内部的残差恰为 \(f\)。对变系数或含反应项的方程要重新计算残差。打开\href{https://zj139.github.io/coffee-and-infinity/math/numerical-analysis/\#fem-experiment}{自适应网格实验}，比较例 14.1 中右端附近的单元和左侧等长单元。判停用全局上界，选段则看每一项的贡献。
+这里单元内部的残差恰为 \(f\)。对变系数或含反应项的方程要重新计算残差。打开\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/math/numerical-analysis/\#fem-experiment}{自适应网格实验}，比较例 14.1 中右端附近的单元和左侧等长单元。判停用全局上界，选段则看每一项的贡献。
 
 \Needspace{8\baselineskip}
 
@@ -278,6 +278,6 @@ E_n=\frac{\eta}{12}+\frac{1-\eta}{12n^2}.
 
 故 \(n^2\ge 0.9994/0.0006\)，取 \(n=41\)。代回得到 \(E_{40}\approx1.02052\times10^{-4}\)，\(E_{41}\approx9.95439\times10^{-5}\)。即使无限加密，仍有 \(5\times10^{-5}\) 的最坏误差下限。
 
-现在可以回到\href{https://zj139.github.io/coffee-and-infinity/notes/02d32997ca02560c5a06b91a/}{课程导读}中的那根杆。第 1---5 章给出了方程的求解、稳定性和矩阵工具，第 6---11 章说明插值、积分与投影各自保留什么，第 12---14 章则把它们放回微分方程。复习时不妨给自己的每个数值答案加上一行，写清楚所求的量、误差的度量、可以检查的停止条件，以及再多花一次计算能消去哪部分误差。
+现在可以回到\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/02d32997ca02560c5a06b91a/}{课程导读}中的那根杆。第 1---5 章给出了方程的求解、稳定性和矩阵工具，第 6---11 章说明插值、积分与投影各自保留什么，第 12---14 章则把它们放回微分方程。复习时不妨给自己的每个数值答案加上一行，写清楚所求的量、误差的度量、可以检查的停止条件，以及再多花一次计算能消去哪部分误差。
 
 \end{document}

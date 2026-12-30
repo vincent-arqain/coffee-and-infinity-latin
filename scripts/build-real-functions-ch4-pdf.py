@@ -8,7 +8,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'content/notes/real-functions'
-WEB = 'https://zj139.github.io/coffee-and-infinity'
+WEB = 'https://vincent-arqain.github.io/coffee-and-infinity-latin'
 IDS = {'c15167148a7e99cbefa5d46f': 'ch04-s1',
        'a1a665ae4cd9f8c09efae12e': 'ch04-s2',
        'e1dec84d3fc9dd592c25bd52': 'ch04-practice'}

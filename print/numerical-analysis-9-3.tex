@@ -70,7 +70,7 @@
 =\|f-\bar f\|_2^2+W(c-\bar f)^2.
 \]
 
-这就同时求出了唯一的最佳常数和偏离它的代价。若误差取最大值，\href{https://zj139.github.io/coffee-and-infinity/notes/958cd03a711fff20f4a9ab70/}{例 8.3}只看最高与最低两个读数。这里每段时间占多少权重，都会影响答案。
+这就同时求出了唯一的最佳常数和偏离它的代价。若误差取最大值，\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/958cd03a711fff20f4a9ab70/}{例 8.3}只看最高与最低两个读数。这里每段时间占多少权重，都会影响答案。
 
 \textbf{例 9.4（窄边界层）}　设 \(\varepsilon>0\)，在 \([0,1]\) 上取 \(f(x)=1-e^{-x/\varepsilon}\)，权函数恒为 \(1\)。求两种准则下的最佳常数。
 
@@ -156,7 +156,7 @@ b_j=\langle f,x^j\rangle .
 \end{aligned}
 \]
 
-这是连续最小二乘的\textbf{正规方程}。与\href{https://zj139.github.io/coffee-and-infinity/notes/9bbc2f4abb33ddf1f312f944/}{第二章的离散最小二乘}对照，数据列的内积在这里成了两个函数乘积的加权积分。
+这是连续最小二乘的\textbf{正规方程}。与\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/9bbc2f4abb33ddf1f312f944/}{第二章的离散最小二乘}对照，数据列的内积在这里成了两个函数乘积的加权积分。
 
 \textbf{为何一定有解？} 矩阵 \(M\) 对称。取非零向量 \(d=(d_0,\ldots,d_n)^{\mathsf T}\)，相应的多项式 \(h(x)=\sum_{k=0}^n d_kx^k\) 至多有有限个零点，故
 
@@ -174,7 +174,7 @@ d^{\mathsf T}Md=\int_a^b w(x)h(x)^2\,dx>0.
 
 \Needspace{6\baselineskip}\section{9.3.4 正定的系统也会放大误差}\label{ux6b63ux5b9aux7684ux7cfbux7edfux4e5fux4f1aux653eux5927ux8befux5dee}
 
-在 \((0,1)\) 上取 \(w=1\)。由 \(M_{jk}=\int_0^1 x^{j+k}\,dx=1/(j+k+1)\)，正规方程的系数矩阵恰好是\href{https://zj139.github.io/coffee-and-infinity/notes/b84a37ffe1716cf53175ad8a/}{希尔伯特矩阵}。
+在 \((0,1)\) 上取 \(w=1\)。由 \(M_{jk}=\int_0^1 x^{j+k}\,dx=1/(j+k+1)\)，正规方程的系数矩阵恰好是\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b84a37ffe1716cf53175ad8a/}{希尔伯特矩阵}。
 
 先用一条直线逼近 \(x^2\)。代入 \(n=1\) 得
 
@@ -216,7 +216,7 @@ d^{\mathsf T}Md=\int_a^b w(x)h(x)^2\,dx>0.
 
 设 \(\varphi_j\) 是关于 \(w\) 的一列正交多项式，\(\deg\varphi_j=j\)。求 \(x^{n+1}\) 在 \(P_n\) 中的最佳二范数逼近和误差。再在 \((-1,1)\) 上取 \(w=1\)，用次数至多为二的多项式逼近 \(x^3\)。
 
-\textbf{解}　和\href{https://zj139.github.io/coffee-and-infinity/notes/155735bb967ecfa518041db9/}{定理 8.6}一样，先看所有允许的误差。无论减去哪一个 \(q\in P_n\)，\(x^{n+1}-q\) 都是首一的 \(n+1\) 次多项式。现在还要求它与 \(P_n\) 正交。
+\textbf{解}　和\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/155735bb967ecfa518041db9/}{定理 8.6}一样，先看所有允许的误差。无论减去哪一个 \(q\in P_n\)，\(x^{n+1}-q\) 都是首一的 \(n+1\) 次多项式。现在还要求它与 \(P_n\) 正交。
 
 设 \(\kappa_{n+1}\) 是 \(\varphi_{n+1}\) 的最高次项系数。因 \(\varphi_0,\ldots,\varphi_n\) 次数各异，它们构成 \(P_n\) 的一组基。故 \(\varphi_{n+1}/\kappa_{n+1}\) 恰好同时满足这两个条件。于是
 
@@ -300,6 +300,6 @@ u+\frac23v=\frac12,\qquad
 
 合上讲义，试用一句话说明为什么最佳水平线配平正负面积，最佳斜线还要配平一次矩。若一个候选多项式有某个矩条件不成立，怎样立刻写出一个更好的多项式？若只知道系数矩阵正定，能保证它的条件数小吗？
 
-在\href{https://zj139.github.io/coffee-and-infinity/math/numerical-analysis/\#projection-experiment}{投影实验}中，先将权函数调回常数，再逐渐偏向右端。预测直线会往哪个方向倾斜，然后用两个矩条件验证。下一讲从 \(x^2-x+1/6\) 出发，把这种构造推广到任意次数。
+在\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/math/numerical-analysis/\#projection-experiment}{投影实验}中，先将权函数调回常数，再逐渐偏向右端。预测直线会往哪个方向倾斜，然后用两个矩条件验证。下一讲从 \(x^2-x+1/6\) 出发，把这种构造推广到任意次数。
 
 \end{document}

@@ -16,7 +16,7 @@
       "n": "1.1",
       "ch": 1,
       "title": "集合及其运算",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/cb6b5bc9cf2cbe600a3eff74/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/cb6b5bc9cf2cbe600a3eff74/",
       "pg": 1,
       "cards": [
         [
@@ -34,7 +34,7 @@
       "n": "1.2",
       "ch": 1,
       "title": "映射及其性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/f8f3dd59b1831cc5aff16b52/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/f8f3dd59b1831cc5aff16b52/",
       "pg": 4,
       "cards": [
         [
@@ -52,7 +52,7 @@
       "n": "1.3",
       "ch": 1,
       "title": "等价关系与集合分类",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/c2c4e6bb82a5e307116f9b58/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c2c4e6bb82a5e307116f9b58/",
       "pg": 9,
       "cards": [
         [
@@ -70,7 +70,7 @@
       "n": "2.1",
       "ch": 2,
       "title": "群的定义与例子",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/dffcc473f801471befe6a80e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/dffcc473f801471befe6a80e/",
       "pg": 13,
       "cards": [
         [
@@ -88,7 +88,7 @@
       "n": "2.2",
       "ch": 2,
       "title": "子群及其判定",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/ad728dfaf62718a8db1531af/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ad728dfaf62718a8db1531af/",
       "pg": 18,
       "cards": [
         [
@@ -115,7 +115,7 @@
       "n": "2.3",
       "ch": 2,
       "title": "变换群与置换群　群的同构",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/07691fb8359fc4e06d3e84ae/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/07691fb8359fc4e06d3e84ae/",
       "pg": 22,
       "cards": [
         [
@@ -142,7 +142,7 @@
       "n": "2.4",
       "ch": 2,
       "title": "循环群",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/e11aee998ddc773dfe3bf1d9/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e11aee998ddc773dfe3bf1d9/",
       "pg": 28,
       "cards": [
         [
@@ -160,7 +160,7 @@
       "n": "2.5",
       "ch": 2,
       "title": "不变子群与商群",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/596d9482d4d4fa8a2cc2090d/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/596d9482d4d4fa8a2cc2090d/",
       "pg": 31,
       "cards": [
         [
@@ -178,7 +178,7 @@
       "n": "3.1",
       "ch": 3,
       "title": "群的同态",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/b814f8d447be5ff94f7e86d4/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b814f8d447be5ff94f7e86d4/",
       "pg": 43,
       "cards": [
         [
@@ -196,7 +196,7 @@
       "n": "3.2",
       "ch": 3,
       "title": "同态基本定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/16be88321a7b7efb42d3baef/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/16be88321a7b7efb42d3baef/",
       "pg": 47,
       "cards": [
         [
@@ -214,7 +214,7 @@
       "n": "3.3",
       "ch": 3,
       "title": "群作用于集合",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/56f2ce6252d5aa09c2eaba55/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/56f2ce6252d5aa09c2eaba55/",
       "pg": 54,
       "cards": [
         [
@@ -241,7 +241,7 @@
       "n": "3.4",
       "ch": 3,
       "title": "Sylow 定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/6f9206398b0a9afed0b3b2c6/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/6f9206398b0a9afed0b3b2c6/",
       "pg": 59,
       "cards": [
         [
@@ -259,7 +259,7 @@
       "n": "3.5",
       "ch": 3,
       "title": "直积与有限交换群",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/49322a465b8f7524d96b3d7f/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/49322a465b8f7524d96b3d7f/",
       "pg": 63,
       "cards": [
         [
@@ -277,7 +277,7 @@
       "n": "4.1",
       "ch": 4,
       "title": "环的定义与例子",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/203af77322c51db43e6db22a/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/203af77322c51db43e6db22a/",
       "pg": 73,
       "cards": [
         [
@@ -295,7 +295,7 @@
       "n": "4.2",
       "ch": 4,
       "title": "环的基本性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/0a96a797f16928e1ab44ee16/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0a96a797f16928e1ab44ee16/",
       "pg": 77,
       "cards": [
         [
@@ -313,7 +313,7 @@
       "n": "4.3",
       "ch": 4,
       "title": "子环　理想与商环",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/b135eaf120b20cca550068cd/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b135eaf120b20cca550068cd/",
       "pg": 81,
       "cards": [
         [
@@ -331,7 +331,7 @@
       "n": "4.4",
       "ch": 4,
       "title": "素理想与极大理想",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/b5ac9597fc1cba006db837f2/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b5ac9597fc1cba006db837f2/",
       "pg": 84,
       "cards": [
         [
@@ -349,7 +349,7 @@
       "n": "4.5",
       "ch": 4,
       "title": "环的同态",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/bbcb8ab2ee405183ec701145/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/bbcb8ab2ee405183ec701145/",
       "pg": 86,
       "cards": [
         [
@@ -367,7 +367,7 @@
       "n": "4.6",
       "ch": 4,
       "title": "同态基本定理",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/b8d27faf6358cc08507e04f2/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b8d27faf6358cc08507e04f2/",
       "pg": 89,
       "cards": [
         [
@@ -385,7 +385,7 @@
       "n": "4.7",
       "ch": 4,
       "title": "唯一分解整环",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/e7b6f2c55043c29bb0989cad/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e7b6f2c55043c29bb0989cad/",
       "pg": 91,
       "cards": [
         [
@@ -403,7 +403,7 @@
       "n": "5.1",
       "ch": 5,
       "title": "分式域",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/11864d26d4b20df7ab1b14e1/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/11864d26d4b20df7ab1b14e1/",
       "pg": 99,
       "cards": [
         [
@@ -421,7 +421,7 @@
       "n": "5.2",
       "ch": 5,
       "title": "域的特征",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/6078f936b34dccb3882117c1/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/6078f936b34dccb3882117c1/",
       "pg": 101,
       "cards": [
         [
@@ -439,7 +439,7 @@
       "n": "5.3",
       "ch": 5,
       "title": "单纯扩张",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/e16af54b36db7276a415066e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e16af54b36db7276a415066e/",
       "pg": 102,
       "cards": [
         [
@@ -457,7 +457,7 @@
       "n": "5.4",
       "ch": 5,
       "title": "有限扩张与代数扩张",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/55ea9758191eba7e2850e8e5/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/55ea9758191eba7e2850e8e5/",
       "pg": 105,
       "cards": [
         [
@@ -475,7 +475,7 @@
       "n": "5.5",
       "ch": 5,
       "title": "分裂域",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/53f7e95d37fc57162a857765/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/53f7e95d37fc57162a857765/",
       "pg": 108,
       "cards": [
         [
@@ -493,7 +493,7 @@
       "n": "6.1",
       "ch": 6,
       "title": "有限域的结构特点",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/0c5d63c0fc5c06a114e0745e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0c5d63c0fc5c06a114e0745e/",
       "pg": 115,
       "cards": [
         [
@@ -511,7 +511,7 @@
       "n": "6.2",
       "ch": 6,
       "title": "有限域中元素的表示与运算",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/030dfdf3faac0f3ffed8e30b/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/030dfdf3faac0f3ffed8e30b/",
       "pg": 117,
       "cards": [
         [
@@ -529,7 +529,7 @@
       "n": "6.3",
       "ch": 6,
       "title": "有限域上的多项式",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/c2c9d9037b75f1b0be78fd8a/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c2c9d9037b75f1b0be78fd8a/",
       "pg": 119,
       "cards": [
         [
@@ -547,7 +547,7 @@
       "n": "6.4",
       "ch": 6,
       "title": "迹函数与范数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/567762a621a6695ed78b9d2b/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/567762a621a6695ed78b9d2b/",
       "pg": 122,
       "cards": [
         [
@@ -565,7 +565,7 @@
       "n": "6.5",
       "ch": 6,
       "title": "有限域的应用",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/feb66ee050d9023b1e7a773e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/feb66ee050d9023b1e7a773e/",
       "pg": 123,
       "cards": [
         [

@@ -96,7 +96,7 @@ p_i(x)=T_i(x)+\frac{y_i-T_i(x_i)}{h_i^n}(x-x_{i-1})^n.
 
 把 \(p_i\) 在右端的各阶导数传给下一段，就能一直走到 \(b\)。每组初始导数恰对应一条样条。不同的初始导数给出不同的第一段，这就证明了自由度恰为 \(n-1\)。当 \(n=1\) 时没有初始导数要选，构造直接给出折线。
 
-这里说的独立，指新增线性条件在\textbf{所有节点值都为零的样条空间上}线性无关。重复指定一个已有的节点值不会减少自由度。三次时左端的速度和加速度可以同时指定。改为两端各给一个加速度是否可行，须另证相应方程有唯一解，见 \href{https://zj139.github.io/coffee-and-infinity/notes/e0cb2d51206cb70a5582da83/}{§11.4}。
+这里说的独立，指新增线性条件在\textbf{所有节点值都为零的样条空间上}线性无关。重复指定一个已有的节点值不会减少自由度。三次时左端的速度和加速度可以同时指定。改为两端各给一个加速度是否可行，须另证相应方程有唯一解，见 \href{https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e0cb2d51206cb70a5582da83/}{§11.4}。
 
 \Needspace{6\baselineskip}\section{11.1.4 改动终点为何会影响出发}\label{ux6539ux52a8ux7ec8ux70b9ux4e3aux4f55ux4f1aux5f71ux54cdux51faux53d1}
 
@@ -122,7 +122,7 @@ s\left(\frac12+u\right)
 
 若两端加速度都取零，便得到 §11.4 的自然三次样条。前半段为 \(\frac32x^3-\frac18x\)，出发速度为 \(-\frac18\)。在 \(x=\frac16\) 处里程降到 \(-\frac1{72}\)。它通过了所有读数，却违反了累计里程不能减少的要求。
 
-若取 \(r=6\)，中间的加速度为 \(3\)，两段都还原成 \(x^3\)。试在\href{https://zj139.github.io/coffee-and-infinity/math/numerical-analysis/\#spline-experiment}{样条端点实验}里缓慢调大 \(r\)。当 \(r=2\) 时，四分之一时刻的里程已回到零，但出发速度仍为负。检查少数时刻的里程，可能漏掉两次检查之间的一段倒退。
+若取 \(r=6\)，中间的加速度为 \(3\)，两段都还原成 \(x^3\)。试在\href{https://vincent-arqain.github.io/coffee-and-infinity-latin/math/numerical-analysis/\#spline-experiment}{样条端点实验}里缓慢调大 \(r\)。当 \(r=2\) 时，四分之一时刻的里程已回到零，但出发速度仍为负。检查少数时刻的里程，可能漏掉两次检查之间的一段倒退。
 
 \Needspace{6\baselineskip}\section{11.1.5 原创进阶训练}\label{ux539fux521bux8fdbux9636ux8badux7ec3}
 

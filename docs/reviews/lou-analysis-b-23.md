@@ -70,4 +70,4 @@ B116 与 B148 保留原位置与暂跳过状态，均未补写缺失教材内容
 
 原六个文件已作为 PR #34 提交；在用户明确批准并重新核对 main 与 PR head 后采用 squash 合并。由于现有 Pages 工作流只在 main 推送等发布事件触发，合并前的本地检查不能称为 CI 已通过。修正沿用独立 PR 与 squash 合并流程，属于完成已批准发布所需的校验兼容性修复。
 
-合并后核验对应发布提交的 GitHub Actions 构建与 Pages 部署、正式题解页面及目录入口；成功后以实际发布提交的完整 Git 树制作带北京时间日期与 SHA 的源码 ZIP，核对 Git blob、文件总数、ZIP CRC 与 SHA-256，再保存并校验备份及发布核验记录。正式地址预定为 https://zj139.github.io/coffee-and-infinity/problems/07a9f1208dd119dd666e6278/ ，此处仅记录确定性路由，不声称已上线。
+合并后核验对应发布提交的 GitHub Actions 构建与 Pages 部署、正式题解页面及目录入口；成功后以实际发布提交的完整 Git 树制作带北京时间日期与 SHA 的源码 ZIP，核对 Git blob、文件总数、ZIP CRC 与 SHA-256，再保存并校验备份及发布核验记录。正式地址预定为 https://vincent-arqain.github.io/coffee-and-infinity-latin/problems/07a9f1208dd119dd666e6278/ ，此处仅记录确定性路由，不声称已上线。

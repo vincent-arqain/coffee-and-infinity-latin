@@ -17,7 +17,7 @@
       "n": "1.1",
       "ch": 1,
       "title": "集合及其运算",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/0e5f21d3b088d375c15b0984/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0e5f21d3b088d375c15b0984/",
       "pg": null,
       "cards": [
         [
@@ -35,7 +35,7 @@
       "n": "1.2",
       "ch": 1,
       "title": "映射与基数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/fef27ab74b2add33c448ecc9/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/fef27ab74b2add33c448ecc9/",
       "pg": null,
       "cards": [
         [
@@ -53,7 +53,7 @@
       "n": "1.3",
       "ch": 1,
       "title": "$\\mathbb{R}^n$ 中的点集",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/f8808a2db6abcf5d27c9a858/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/f8808a2db6abcf5d27c9a858/",
       "pg": null,
       "cards": [
         [
@@ -71,7 +71,7 @@
       "n": "1.4",
       "ch": 1,
       "title": "点集的结构",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/ecc4950d6b4d6926132e26d6/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ecc4950d6b4d6926132e26d6/",
       "pg": null,
       "cards": [
         [
@@ -98,7 +98,7 @@
       "n": "1.5",
       "ch": 1,
       "title": "点集上的连续函数与纲",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/5c566f7d6b0540b251169a8e/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/5c566f7d6b0540b251169a8e/",
       "pg": null,
       "cards": [
         [
@@ -116,7 +116,7 @@
       "n": "2.1",
       "ch": 2,
       "title": "Lebesgue 外测度",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/634392d34463d684521030ec/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/634392d34463d684521030ec/",
       "pg": null,
       "cards": [
         [
@@ -134,7 +134,7 @@
       "n": "2.2",
       "ch": 2,
       "title": "可测集",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/74ed40829d247954f93fe553/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/74ed40829d247954f93fe553/",
       "pg": null,
       "cards": [
         [
@@ -161,7 +161,7 @@
       "n": "2.3",
       "ch": 2,
       "title": "可测集的结构",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/2927f1ceed0909c0bc734ea1/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/2927f1ceed0909c0bc734ea1/",
       "pg": null,
       "cards": [
         [
@@ -179,7 +179,7 @@
       "n": "2.4",
       "ch": 2,
       "title": "测度的变换性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/6eb7abf3151cbaef49931441/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/6eb7abf3151cbaef49931441/",
       "pg": null,
       "cards": [
         [
@@ -197,7 +197,7 @@
       "n": "2.5",
       "ch": 2,
       "title": "不可测集",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/c324d499ca4889935e4e9803/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/c324d499ca4889935e4e9803/",
       "pg": null,
       "cards": [
         [
@@ -215,7 +215,7 @@
       "n": "3.1",
       "ch": 3,
       "title": "可测函数的定义与性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/d56428b03cb5fe57be5137b8/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/d56428b03cb5fe57be5137b8/",
       "pg": null,
       "cards": [
         [
@@ -233,7 +233,7 @@
       "n": "3.2",
       "ch": 3,
       "title": "可测函数列的收敛",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/3e0384d9521c7049c244a5ac/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/3e0384d9521c7049c244a5ac/",
       "pg": null,
       "cards": [
         [
@@ -260,7 +260,7 @@
       "n": "3.3",
       "ch": 3,
       "title": "可测函数的构造",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/de77c99cfa073a78b0b5a290/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/de77c99cfa073a78b0b5a290/",
       "pg": null,
       "cards": [
         [
@@ -278,7 +278,7 @@
       "n": "4.1",
       "ch": 4,
       "title": "非负可测函数的积分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/8c54d5c8829d8bc67a1a96dd/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/8c54d5c8829d8bc67a1a96dd/",
       "pg": null,
       "cards": [
         [
@@ -305,7 +305,7 @@
       "n": "4.2",
       "ch": 4,
       "title": "一般可测函数的积分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/e554a63c178fe77bb9fbee4f/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/e554a63c178fe77bb9fbee4f/",
       "pg": null,
       "cards": [
         [
@@ -332,7 +332,7 @@
       "n": "4.3",
       "ch": 4,
       "title": "可积函数的逼近",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/b06fa40db7e6133da7b008cb/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/b06fa40db7e6133da7b008cb/",
       "pg": null,
       "cards": [
         [
@@ -350,7 +350,7 @@
       "n": "4.4",
       "ch": 4,
       "title": "与 Riemann 积分的关系",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/0ad2b8c1435e7a75bac459c9/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/0ad2b8c1435e7a75bac459c9/",
       "pg": null,
       "cards": [
         [
@@ -368,7 +368,7 @@
       "n": "4.5",
       "ch": 4,
       "title": "重积分与累次积分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/ac5556cb55eccf4e8feeaa99/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ac5556cb55eccf4e8feeaa99/",
       "pg": null,
       "cards": [
         [
@@ -386,7 +386,7 @@
       "n": "5.1",
       "ch": 5,
       "title": "单调函数的可微性",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/3607b51b96c790b7c4ef0064/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/3607b51b96c790b7c4ef0064/",
       "pg": null,
       "cards": [
         [
@@ -404,7 +404,7 @@
       "n": "5.2",
       "ch": 5,
       "title": "有界变差函数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/969873b8049aaac7664620b2/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/969873b8049aaac7664620b2/",
       "pg": null,
       "cards": [
         [
@@ -422,7 +422,7 @@
       "n": "5.3",
       "ch": 5,
       "title": "不定积分的微分",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/ec983d26c2f572f325829830/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/ec983d26c2f572f325829830/",
       "pg": null,
       "cards": [
         [
@@ -440,7 +440,7 @@
       "n": "5.4",
       "ch": 5,
       "title": "绝对连续函数",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/1449d3776427e8b0be20ce9a/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/1449d3776427e8b0be20ce9a/",
       "pg": null,
       "cards": [
         [
@@ -458,7 +458,7 @@
       "n": "6.1",
       "ch": 6,
       "title": "$L^p$ 空间的定义",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/74deda2a3b4902264c369d08/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/74deda2a3b4902264c369d08/",
       "pg": null,
       "cards": [
         [
@@ -476,7 +476,7 @@
       "n": "6.2",
       "ch": 6,
       "title": "基本不等式",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/135b325ccff54d992adc1b16/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/135b325ccff54d992adc1b16/",
       "pg": null,
       "cards": [
         [
@@ -503,7 +503,7 @@
       "n": "6.3",
       "ch": 6,
       "title": "$L^p$ 空间的性质",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/780c2926ff02d85cf08733f6/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/780c2926ff02d85cf08733f6/",
       "pg": null,
       "cards": [
         [
@@ -530,7 +530,7 @@
       "n": "6.4",
       "ch": 6,
       "title": "$L^2$ 空间",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/309719085072debf398ab006/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/309719085072debf398ab006/",
       "pg": null,
       "cards": [
         [
@@ -548,7 +548,7 @@
       "n": "6.5",
       "ch": 6,
       "title": "$L^p$ 空间的对偶",
-      "url": "https://zj139.github.io/coffee-and-infinity/notes/140e188d82bb59c40addf313/",
+      "url": "https://vincent-arqain.github.io/coffee-and-infinity-latin/notes/140e188d82bb59c40addf313/",
       "pg": null,
       "cards": [
         [
