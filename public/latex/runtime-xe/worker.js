@@ -3,61 +3,137 @@
 // only fetched for documents that need XeTeX (Chinese text or ctex/xeCJK/
 // fontspec/unicode-math); English documents keep using ../runtime/.
 // TeX's synchronous file lookups must never become network requests.
-// The engine .wasm files and texlive-xe.bin are stored as base64 text
-// chunks (see chunks.json) because the repository write path used to
-// publish them only accepts UTF-8 text; they are decoded and reassembled
-// here, byte for byte, before use.
+// Assets are stored directly as gzip-compressed binaries (see chunks.json):
+// a compact core archive is loaded once per compile and passed to dvipdfm via
+// seed message, while optional packs (tikz, macros, fonts) load on demand.
 'use strict';
 
 const nativeFetch = self.fetch.bind(self);
-let chunkManifest;
+const VERSION = '6';
+const params = new URLSearchParams(self.location.search);
+const engine = params.get('engine');
+const wantSeed = params.get('seed') === '1';
+const initialPacks = (params.get('packs') || '').split(',').filter(Boolean);
 
-async function loadChunked(name) {
-  if (!chunkManifest) {
-    const response = await nativeFetch('chunks.json?v=5');
-    if (!response.ok) throw new Error('无法读取分块清单，HTTP ' + response.status);
-    chunkManifest = await response.json();
+let seedResolver;
+const seedPromise = wantSeed ? new Promise(resolve => { seedResolver = resolve; }) : Promise.resolve(null);
+self.onmessage = event => {
+  if (event.data && event.data.cmd === 'seed' && seedResolver) {
+    const resolve = seedResolver;
+    seedResolver = null;
+    resolve(event.data);
   }
-  const entry = chunkManifest[name];
-  if (!entry) throw new Error('分块清单缺少 ' + name);
-  const parts = [];
-  let total = 0;
-  for (const chunk of entry.chunks) {
-    const response = await nativeFetch(chunk + '?v=5');
-    if (!response.ok) throw new Error('无法读取 ' + chunk + '，HTTP ' + response.status);
-    const binary = atob((await response.text()).trim());
-    const part = new Uint8Array(binary.length);
-    for (let i = 0; i < binary.length; i++) part[i] = binary.charCodeAt(i);
-    parts.push(part);
-    total += part.length;
-  }
-  const bytes = new Uint8Array(total);
-  let offset = 0;
-  for (const part of parts) {
-    bytes.set(part, offset);
-    offset += part.length;
-  }
-  if (bytes.length !== entry.size) throw new Error(name + ' 分块拼装不完整');
-  return bytes;
+};
+
+async function fetchBinary(file) {
+  const response = await nativeFetch(file + '?v=' + VERSION);
+  if (!response.ok) throw new Error('无法读取 ' + file + '，HTTP ' + response.status);
+  return new Uint8Array(await response.arrayBuffer());
 }
 
-async function start() {
-  const engine = new URLSearchParams(self.location.search).get('engine');
-  const packed = await loadChunked('texlive-xe.bin');
-  const bytes = new Uint8Array(await new Response(
-    new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))
-  ).arrayBuffer());
+async function ungzip(buf, layers) {
+  let stream = new Blob([buf]).stream();
+  for (let i = 0; i < layers; i++) {
+    stream = stream.pipeThrough(new DecompressionStream('gzip'));
+  }
+  return new Uint8Array(await new Response(stream).arrayBuffer());
+}
+
+function addArchive(bytes, files) {
   const marker = bytes.indexOf(10);
   const index = JSON.parse(new TextDecoder().decode(bytes.subarray(0, marker)));
-  const files = new Map();
   let offset = marker + 1;
   for (const [name, size] of index) {
     files.set(name, bytes.subarray(offset, offset + size));
     offset += size;
   }
-  if (offset !== bytes.length || !files.has('swiftlatexxetex.fmt')) {
+  if (offset !== bytes.length) throw new Error('TeX 宏包不完整');
+}
+
+async function start() {
+  const seed = await seedPromise;
+  let manifest = seed && seed.manifest;
+  if (!manifest) {
+    const response = await nativeFetch('chunks.json?v=' + VERSION);
+    if (!response.ok) throw new Error('无法读取资源清单，HTTP ' + response.status);
+    manifest = await response.json();
+  }
+
+  const wasmName = engine === 'dvipdfm' ? 'swiftlatexdvipdfm.wasm' : 'swiftlatexxetex.wasm';
+  const wasmEntry = manifest.wasm[wasmName];
+  if (!wasmEntry) throw new Error('资源清单缺少 ' + wasmName);
+  // Start downloading the engine wasm in parallel with the TeX archives.
+  const wasmPromise = fetchBinary(wasmEntry.file).then(gz => ungzip(gz, wasmEntry.gzip || 1));
+  wasmPromise.catch(() => {});
+
+  const buffers = Object.assign({}, seed && seed.buffers);
+  const toLoad = new Set(['core']);
+  for (const name of initialPacks) {
+    if (manifest.packs && manifest.packs[name]) toLoad.add(name);
+  }
+  for (const name of Object.keys(buffers)) {
+    if (name === 'core' || (manifest.packs && manifest.packs[name])) toLoad.add(name);
+  }
+
+  await Promise.all([...toLoad].map(async name => {
+    if (buffers[name]) return;
+    const entry = name === 'core' ? manifest.core : manifest.packs[name];
+    buffers[name] = await fetchBinary(entry.file);
+  }));
+
+  const files = new Map();
+  const loadedPacks = new Set();
+  for (const name of toLoad) {
+    const entry = name === 'core' ? manifest.core : manifest.packs[name];
+    addArchive(await ungzip(buffers[name], entry.gzip || 1), files);
+    if (name !== 'core') loadedPacks.add(name);
+  }
+  if (!files.has('swiftlatexxetex.fmt')) {
     throw new Error('TeX 宏包不完整');
   }
+
+  const rawPost = self.postMessage.bind(self);
+  if (!wantSeed) {
+    // Hand compressed archive buffers back to editor.js so the dvipdfm worker
+    // (or a retry with an extra pack) reuses them without another download.
+    const cacheBuffers = {};
+    const transfer = [];
+    for (const [name, buf] of Object.entries(buffers)) {
+      cacheBuffers[name] = buf;
+      if (buf && buf.buffer && !transfer.includes(buf.buffer)) transfer.push(buf.buffer);
+    }
+    rawPost({ cmd: 'cache', manifest, buffers: cacheBuffers }, transfer);
+  }
+
+  const fileToPack = new Map();
+  if (manifest.packs) {
+    for (const [packName, entry] of Object.entries(manifest.packs)) {
+      for (const fileName of entry.files || []) fileToPack.set(fileName, packName);
+    }
+  }
+  const missingPacks = new Set();
+  function recordMissing(rawName) {
+    if (!rawName) return;
+    for (const cand of [
+      rawName,
+      rawName + '.tfm', rawName + '.tex', rawName + '.sty',
+      rawName + '.cls', rawName + '.def', rawName + '.otf',
+      rawName + '.ttf', rawName + '.pfb', rawName + '.cfg',
+    ]) {
+      const pack = fileToPack.get(cand);
+      if (pack && !loadedPacks.has(pack)) {
+        missingPacks.add(pack);
+        return;
+      }
+    }
+  }
+
+  self.postMessage = msg => {
+    if (msg && msg.cmd === 'compile' && msg.result !== 'ok' && missingPacks.size) {
+      return rawPost(Object.assign({}, msg, { neededPacks: [...missingPacks] }));
+    }
+    return rawPost(msg);
+  };
 
   // SwiftLaTeX's kpathsea adapter asks for font metrics without ".tfm"
   // and for OpenType fonts without ".otf"; it expects "fileid" for hits
@@ -65,6 +141,7 @@ async function start() {
   self.XMLHttpRequest = class {
     open(_method, url) {
       const name = url.split('/').pop();
+      this.rawName = name;
       this.name = url.includes('/3/') && !name.endsWith('.tfm') ? name + '.tfm' : name;
       if (!files.has(this.name) && files.has(name + '.tex')) this.name = name + '.tex';
       if (!files.has(this.name) && files.has(name + '.otf')) this.name = name + '.otf';
@@ -72,17 +149,18 @@ async function start() {
     }
     send() {
       this.response = files.get(this.name);
+      if (!this.response) recordMissing(this.rawName);
       this.status = this.response ? 200 : 301;
     }
     getResponseHeader() { return this.name; }
   };
-  // The Emscripten glue fetches its .wasm by name; serve the reassembled
+
+  // The Emscripten glue fetches its .wasm by name; serve the decompressed
   // bytes for that request and pass everything else through untouched.
-  const wasmName = engine === 'dvipdfm' ? 'swiftlatexdvipdfm.wasm' : 'swiftlatexxetex.wasm';
   self.fetch = async (input, init) => {
     const url = typeof input === 'string' ? input : input.url;
-    if (url.split('/').pop() === wasmName) {
-      return new Response(await loadChunked(wasmName), {
+    if (url.split('/').pop().split('?')[0] === wasmName) {
+      return new Response(await wasmPromise, {
         headers: { 'Content-Type': 'application/wasm' }
       });
     }

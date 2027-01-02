@@ -159,6 +159,20 @@ function prepareXe(src) {
   return out.slice(0, at) + setup.join('\n') + '\n' + out.slice(at);
 }
 
+function detectXePacks(src) {
+  const packs = [];
+  if (/\\(?:usepackage|RequirePackage)(?:\[[^\]]*\])?\{[^}]*(?:tikz|pgf|tcolorbox)[^}]*\}|\\begin\{(?:tikzpicture|axis|tcolorbox)\}/.test(src)) {
+    packs.push('tikz');
+  }
+  if (/\\(?:usepackage|RequirePackage)(?:\[[^\]]*\])?\{[^}]*(?:listings|algorithm|algpseudocode|siunitx|latexrelease)[^}]*\}|\\documentclass(?:\[[^\]]*\])?\{ctxdoc\}/.test(src)) {
+    packs.push('macros');
+  }
+  if (/\\(?:usepackage|RequirePackage)(?:\[[^\]]*\])?\{[^}]*(?:stmaryrd|dsfont|mathrsfs|euscript|wasysym|bbm|cm-super)[^}]*\}|\\(?:textsl|slshape|textsc|scshape|fontfamily)/.test(src)) {
+    packs.push('fonts');
+  }
+  return packs;
+}
+
 function compile() {
   if (worker) return;
   if (!source.value.trim()) return note('请输入一份完整的 LaTeX 文档。');
@@ -174,19 +188,76 @@ function compile() {
   stop.hidden = false;
   const xe = xeNeeded(lastSource);
   const src = xe ? prepareXe(lastSource) : lastSource;
-  note(xe ? '正在加载中文编译所需的 XeLaTeX 引擎和字体，首次约 33 MB…' : '正在加载本机编译所需的引擎和宏包…');
+  let xeManifest = null, seedBuffers = null, xeXdv = null;
+  const loadedPacks = new Set(xe ? detectXePacks(lastSource) : []);
+  const retriedPacks = new Set();
+  note(xe ? '正在加载中文编译所需的 XeLaTeX 引擎和字体，首次约 11.5 MB…' : '正在加载本机编译所需的引擎和宏包…');
   function finish(message) {
+    xeManifest = seedBuffers = xeXdv = null;
     stopWorker();
     note(message);
   }
+  function cloneSeed() {
+    const buffers = {};
+    const transfer = [];
+    for (const [name, buf] of Object.entries(seedBuffers)) {
+      const sliced = buf.slice();
+      buffers[name] = sliced;
+      transfer.push(sliced.buffer);
+    }
+    return { msg: { cmd: 'seed', manifest: xeManifest, buffers }, transfer };
+  }
+  async function ensurePacks(names) {
+    for (const name of names) {
+      if (seedBuffers[name]) continue;
+      const entry = xeManifest?.packs?.[name];
+      if (!entry) continue;
+      const res = await fetch(new URL('./runtime-xe/' + entry.file + '?v=6', import.meta.url));
+      if (!res.ok) throw new Error('无法读取扩展宏包 ' + name);
+      seedBuffers[name] = new Uint8Array(await res.arrayBuffer());
+    }
+  }
+  let onMessage;
+  function launchXeWorker(nextStage, useSeed) {
+    const qs = new URLSearchParams({ engine: nextStage === 'dvipdfm' ? 'dvipdfm' : 'xetex', v: '6' });
+    if (useSeed) qs.set('seed', '1');
+    else if (loadedPacks.size) qs.set('packs', [...loadedPacks].join(','));
+    worker = new Worker(new URL('./runtime-xe/worker.js?' + qs.toString(), import.meta.url));
+    worker.onerror = () => finish(nextStage === 'dvipdfm'
+      ? 'PDF 转换引擎加载失败，请检查网络和设备可用内存后重试。'
+      : '引擎加载失败，请检查网络和设备可用内存后重试。');
+    if (nextStage === 'dvipdfm') {
+      worker.onmessage = event => {
+        if (event.data.cmd === 'cache') {
+          xeManifest = event.data.manifest;
+          seedBuffers = event.data.buffers;
+          return;
+        }
+        if (event.data.result === 'ok' && !event.data.cmd) {
+          worker.onmessage = onMessage;
+          worker.postMessage({ cmd: 'writefile', url: 'main.xdv', src: new Uint8Array(xeXdv) });
+          return;
+        }
+        onMessage(event);
+      };
+    } else {
+      worker.onmessage = onMessage;
+    }
+    if (useSeed) {
+      const { msg, transfer } = cloneSeed();
+      worker.postMessage(msg, transfer);
+    }
+  }
   try {
     // Start each run in a fresh virtual filesystem. Abort loops by terminating it.
-    worker = new Worker(new URL(xe ? './runtime-xe/worker.js?engine=xetex&v=5' : './runtime/worker.js',import.meta.url));
-    timer = setTimeout(() => finish('加载超时，请检查网络后重试。'),xe ? 240000 : 90000);
-    worker.onerror = () => finish('引擎加载失败，请检查网络和设备可用内存后重试。');
     let pass = 0, stage = 'tex', xeLog = '';
-    const onMessage = ({data}) => {
+    onMessage = ({data}) => {
       if (serial !== job || !worker) return;
+      if (data.cmd === 'cache') {
+        xeManifest = data.manifest;
+        seedBuffers = data.buffers;
+        return;
+      }
       if (data.result === 'ok' && !data.cmd) {
         clearTimeout(timer);
         timer = setTimeout(() => finish('编译超过 ' + (xe ? 60 : 30) + ' 秒，已停止。请检查循环或缩短文稿。'),xe ? 60000 : 30000);
@@ -212,28 +283,40 @@ function compile() {
           return;
         }
         if (xe && stage === 'tex') {
-          // XeTeX produces XDV; convert it to PDF in a second worker.
+          // XeTeX produces XDV; convert it to PDF in a second worker reusing cached archives.
           xeLog = text;
           stage = 'dvipdfm';
-          const xdv = data.pdf;
+          xeXdv = data.pdf;
           worker.terminate();
           note('正在把排版结果转换为 PDF…');
-          worker = new Worker(new URL('./runtime-xe/worker.js?engine=dvipdfm&v=5',import.meta.url));
-          worker.onerror = () => finish('PDF 转换引擎加载失败，请检查网络和设备可用内存后重试。');
-          worker.onmessage = event => {
-            if (event.data.result === 'ok' && !event.data.cmd) {
-              worker.onmessage = onMessage;
-              worker.postMessage({cmd:'writefile',url:'main.xdv',src:new Uint8Array(xdv)});
-              return;
-            }
-            onMessage(event);
-          };
+          launchXeWorker('dvipdfm', Boolean(xeManifest && seedBuffers));
           return;
         }
+        const pdfBytes = new Uint8Array(data.pdf);
+        xeManifest = seedBuffers = xeXdv = null;
         stopWorker();
         log.querySelector('pre').textContent = xeLog || text;
         log.hidden = !(xeLog || text);
-        void preview(new Uint8Array(data.pdf),job,xe);
+        void preview(pdfBytes,job,xe);
+        return;
+      }
+      const toRetry = xe && xeManifest && seedBuffers && Array.isArray(data.neededPacks)
+        ? data.neededPacks.filter(name => !retriedPacks.has(name) && xeManifest.packs?.[name])
+        : [];
+      if (toRetry.length) {
+        for (const name of toRetry) { retriedPacks.add(name); loadedPacks.add(name); }
+        worker.terminate();
+        worker = null;
+        note('正在按需加载扩展宏包或字体…');
+        ensurePacks(toRetry).then(() => {
+          if (serial !== job) return;
+          pass = 0;
+          clearTimeout(timer);
+          timer = setTimeout(() => finish('加载超时，请检查网络后重试。'), 240000);
+          launchXeWorker(stage, true);
+        }).catch(() => {
+          if (serial === job) finish('扩展宏包加载失败，请检查网络后重试。');
+        });
         return;
       }
       const line = text.match(/^l\.(\d+)/m)?.[1];
@@ -243,7 +326,14 @@ function compile() {
       log.open = Boolean(text);
       finish((line ? '第 ' + line + ' 行' : '') + '编译失败。' + (first || '请检查文稿、宏包和网络连接。'));
     };
-    worker.onmessage = onMessage;
+    timer = setTimeout(() => finish('加载超时，请检查网络后重试。'),xe ? 240000 : 90000);
+    if (xe) {
+      launchXeWorker('tex', false);
+    } else {
+      worker = new Worker(new URL('./runtime/worker.js',import.meta.url));
+      worker.onerror = () => finish('引擎加载失败，请检查网络和设备可用内存后重试。');
+      worker.onmessage = onMessage;
+    }
   } catch {
     finish('浏览器无法启动编译器，请检查站点权限。');
   }

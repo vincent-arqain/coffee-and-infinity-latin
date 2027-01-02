@@ -23,11 +23,11 @@ Letting \(n \to \infty\), we obtain
 export function LatexLab() {
   return <section className="collection-page wrap" id="latex-lab">
     <link rel="stylesheet" href="/latex/editor.css"/>
-    <script type="module" src="/latex/editor.js?v=5"/>
+    <script type="module" src="/latex/editor.js?v=6"/>
     <header className="page-heading">
       <div className="breadcrumb"><a href="/">首页</a><span>/</span><a href="/math/">数学</a><span>/</span><span>LaTeX</span></div>
       <h1>LaTeX 编译器</h1>
-      <p>在浏览器里把源码编译为 PDF。文稿留在本机，英文首次编译和预览约需加载 10.2 MB，中文首次约需加载 33 MB。</p>
+      <p>在浏览器里把源码编译为 PDF。文稿留在本机，英文首次编译和预览约需加载 10.2 MB，中文首次约需加载 11.5 MB（TikZ、listings、额外字体等按需加载）。</p>
     </header>
     <noscript>请启用 JavaScript 后使用编译器。</noscript>
     <div className="tex-workspace">
